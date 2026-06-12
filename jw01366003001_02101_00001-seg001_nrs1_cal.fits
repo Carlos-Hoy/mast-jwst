@@ -1,0 +1,2060 @@
+SIMPLE  =                    T / conforms to FITS standard                      BITPIX  =                    8 / array data type                                NAXIS   =                    0 / number of array dimensions                     EXTEND  =                    T                                                  DATE    = '2026-03-03T21:02:25.087' / UTC date file created                     ORIGIN  = 'STSCI   '           / Organization responsible for creating file     TIMESYS = 'UTC     '           / principal time system for time-related keywordsTIMEUNIT= 's       '           / Default unit applicable to all time values     FILENAME= 'jw01366003001_02101_00001-seg001_nrs1_cal.fits' / Name of the file   SDP_VER = '2025_4a '           / Data Processing (DP) Software Version          PRD_VER = 'PRDOPSSOC-072'      / S&OC Project Reference Database (PRD) Version  OSS_VER = '008.004.011.000'    / Observatory Scheduling Software (OSS) Version  GSC_VER = 'GSC31   '           / Guide Star Catalog (GSC) Version               CAL_VER = '1.20.2  '           / Calibration Software Version                   CAL_VCS = 'RELEASE '           / Calibration software version control sys numberDATAMODL= 'ImageModel'         / Type of data model                             TELESCOP= 'JWST    '           / Telescope used to acquire the data             HGA_MOVE=                    F / High Gain Antenna moved during data collection PWFSEET =    59790.60304303241 / [d] Previous WFS exposure end time in MJD      NWFSEST =    59792.63712438657 / [d] Next WFS exposure start time in MJD        COMPRESS=                    F / On-board data compression was used (T/F)                                                                                               Association information                                                                                                                                 ASNPOOL = 'jw01366_20251218t180338_pool.csv' / Name of the ASN pool             ASNTABLE= 'jw01366-o003_20251218t180338_image2_00002_asn.json' / Name of the ASN                                                                                        Program information                                                                                                                                     TITLE   = 'The Transiting Exoplanet Community Early Release Science Program' / PPI_NAME = 'Meech, Annabella'   / Principal investigator name                    CATEGORY= 'ERS     '           / Program category                               SCICAT  = 'Planets and Planet Formation' / Science category assigned during TAC                                                                                         Observation identifiers                                                                                                                                 DATE-OBS= '2022-07-30'         / [yyyy-mm-dd] UTC date at start of exposure     TIME-OBS= '21:37:27.645'       / [hh:mm:ss.sss] UTC time at start of exposure   DATE-BEG= '2022-07-30T21:37:27.645' / Date-time start of exposure               DATE-END= '2022-07-30T21:37:27.725' / Date-time end of exposure                 OBS_ID  = 'V01366003001P0000000002101' / Programmatic observation identifier    VISIT_ID= '01366003001'        / Visit identifier                               PROGRAM = '01366   '           / Program number                                 OBSERVTN= '003     '           / Observation number                             VISIT   = '001     '           / Visit number                                   VISITGRP= '02      '           / Visit group identifier                         SEQ_ID  = '1       '           / Parallel sequence identifier                   ACT_ID  = '01      '           / Activity identifier                            EXPOSURE= '1       '           / Exposure request number                        BKGDTARG=                    F / Background target                              TEMPLATE= 'NIRSpec Bright Object Time Series' / Observation template used       OBSLABEL= 'NIRSpec G395H'      / Proposer label for the observation             OBSFOLDR= 'Transmission - WASP-39b' / Name of the APT observation folder                                                                                                Visit information                                                                                                                                       ENG_QUAL= 'SUSPECT '           / Engineering data quality indicator from EngDB  ENGQLPTG= 'CALCULATED_TRACK_TR_202111' / Quality of pointing information from EnVISITYPE= 'PRIME_TARGETED_FIXED' / Visit type                                   VSTSTART= '2022-07-30 20:46:32.4950000' / UTC visit start time                  VISITSTA= 'SUCCESSFUL'         / Status of a visit                              NEXPOSUR=                    3 / Total number of planned exposures in visit     INTARGET=                    F / At least one exposure in visit is internal     TARGOOPP=                    F / Visit scheduled as target of opportunity       TSOVISIT=                    T / Time Series Observation visit indicator        EXP_ONLY=                    F / Special commanding without SI configuration    CROWDFLD=                    F / Are the FGSes in a crowded field?                                                                                                      Target information                                                                                                                                      TARGPROP= 'WASP-39 '           / Proposer's name for the target                 TARGNAME= 'WASP-39 '           / Standard astronomical catalog name for target  TARGTYPE= 'FIXED   '           / Type of target (fixed, moving, generic)        TARGCAT = 'Star    '           / Target category from APT                       TARGDESC= 'Exoplanet Systems'  / Target description from APT                    TARG_RA =   217.32661038621123 / [deg] Target RA at mid time of exposure        TARG_DEC=   -3.444499321649294 / [deg] Target Dec at mid time of exposure       TARGURA =                  0.1 / [arcsec] Target RA uncertainty                 TARGUDEC=                  0.1 / [arcsec] Target Dec uncertainty                MU_RA   = -0.01905299998720449 / [arcsec/yr] Target proper motion in RA         MU_DEC  =             0.000345 / [arcsec/yr] Target proper motion in Dec        MU_EPOCH= '2015-07-02 12:00:00.0000000' / Target proper motion epoch in UT      PROP_RA =   217.32664791666662 / [deg] Proposer's target RA                     PROP_DEC=              -3.4445 / [deg] Proposer's target Dec                                                                                                            Instrument configuration information                                                                                                                    INSTRUME= 'NIRSPEC '           / Instrument used to acquire the data            DETECTOR= 'NRS1    '           / Name of detector used to acquire the data      FILTER  = 'F110W   '           / Name of the filter element used                GRATING = 'MIRROR  '           / Name of the grating element used               FOCUSPOS=                    3 / Focus position                                 MSASTATE= 'PRIMARYPARK_ALLCLOSED' / State of the MSA                            LAMP    = 'NONE    '           / Internal lamp state                            OPMODE  = 'BRIGHTOBJ'          / Lamp operating mode                            GWA_XTIL=          0.340215683 / Grating wheel tilt along instrmnt model Y axis GWA_YTIL=          0.195543036 / Grating wheel tilt along instrmnt model X axis GWA_XP_V=          170.4824148 / GWA X-position/tilt sensor calibrated          GWA_YP_V=           97.9756388 / GWA Y-position/tilt sensor calibrated          GWA_PXAV=            170.40236 / GWA REC avg X-pos/tilt sensor calibrated       GWA_PYAV=    97.94132959999999 / GWA REC avg Y-pos/tilt sensor calibrated       GWA_TILT=           36.0029945 / [K] GWA TILT (avg/calib) temperature                                                                                                   Exposure parameters                                                                                                                                     EXPCOUNT=                    1 / Running count of exposures in visit            EXPRIPAR= 'PRIME   '           / Prime or parallel exposure                     EXP_TYPE= 'NRS_WATA'           / Type of data in the exposure                   EXPSTART=    59790.90101440972 / [d] exposure start time in MJD                 EXPMID  =    59790.90101487269 / [d] exposure mid time in MJD                   EXPEND  =    59790.90101533565 / [d] exposure end time in MJD                   OSF_FILE= '2022211T220758895_003_osf.xml' / Observatory Status File name coverinREADPATT= 'NRSRAPID'           / Readout pattern                                EXSEGNUM=                    1 / Sequential segment number                      EXSEGTOT=                    1 / Total number of segments                       NOUTPUTS=                    1 / Number of detector outputs used                NINTS   =                    1 / Number of integrations in exposure             INTSTART=                    1 / Starting integration number in this segment    INTEND  =                    1 / Ending integration number in this segment      NGROUPS =                    3 / Number of groups in integration                NFRAMES =                    1 / Number of frames per group                     FRMDIVSR=                    1 / Divisor applied to frame-averaged groups       GROUPGAP=                    0 / Number of frames dropped between groups        DRPFRMS1=                    0 / Number of frames dropped prior to first integraDRPFRMS3=                    0 / Number of frames dropped between integrations  NSAMPLES=                    1 / Number of A/D samples per pixel                TSAMPLE =                 10.0 / [us] Time between samples                      TFRAME  =              0.01496 / [s] Time between frames                        TGROUP  =                0.015 / [s] Time between groups                        EFFINTTM=                0.045 / [s] Effective integration time                 EFFEXPTM=                0.045 / [s] Effective exposure time                    TMEASURE=                 0.03 / [s] Measurement time                           DURATION=                 0.08 / [s] Total duration of exposure                 NRSTSTRT=                    1 / Number of reset frames at start of exposure    NRESETS =                    1 / Number of reset frames between integrations    ZEROFRAM=                    F / Zero frame was downlinked separately           DATAPROB=                    F / Science telemetry indicated a problem          SCA_NUM =                  491 / Sensor Chip Assembly number                    DATAMODE=                   50 / post-processing method used in FPAP            SCTARATE=                  0.0 / [ms/s] Spacecraft Clock Time Adjust RATE       GAINFACT=                1.429 / Gain scale factor                              PRIMECRS=             195.3125 / Cosmic Ray rate per thousand pixels per second EXTNCRS =                  0.0 / Snowballs/showers per million pixels per second                                                                                        Subarray parameters                                                                                                                                     SUBARRAY= 'SUB32   '           / Subarray used                                  SUBSTRT1=                 1399 / Starting pixel in axis 1 direction             SUBSTRT2=                  975 / Starting pixel in axis 2 direction             SUBSIZE1=                   32 / Number of pixels in axis 1 direction           SUBSIZE2=                   32 / Number of pixels in axis 2 direction           FASTAXIS=                    2 / Fast readout axis direction                    SLOWAXIS=                    1 / Slow readout axis direction                                                                                                            Dither information                                                                                                                                      PATT_NUM=                    0 / Position number within dither pattern          NUMDTHPT=                    1 / Total number of points in dither pattern       XOFFSET = 6.03933060849859E-13 / [arcsec] X offset in SI ideal coordinate frame YOFFSET = -6.0457443092806E-13 / [arcsec] Y offset in SI ideal coordinate frame                                                                                         Aperture information                                                                                                                                    APERNAME= 'NRS_S1600A1_SLIT'   / PRD science aperture used                      PPS_APER= 'NRS_S1600A1_SLIT'   / original AperName supplied by PPS                                                                                                      Velocity aberration correction information                                                                                                              VA_RA   =    217.3267928465821 / [deg] Velocity aberrated apparent reference RA VA_DEC  =  -3.4434519587928727 / [deg] Velocity aberrated apparent reference Dec                                                                                        Time information                                                                                                                                        BARTDELT=    62.59874829556793 / [s] Barycentric correction at exposure start   BSTRTIME=    59790.90173893227 / [d] Barycentric exposure start time in MJD     BENDTIME=    59790.90173985811 / [d] Barycentric exposure end time in MJD       BMIDTIME=   59790.901739395194 / [d] Barycentric exposure mid time in MJD       HELIDELT=    59.42591044586152 / [s] Heliocentric correction at exposure start  HSTRTIME=    59790.90170220961 / [d] Heliocentric exposure start time in MJD    HENDTIME=    59790.90170313545 / [d] Heliocentric exposure end time in MJD      HMIDTIME=   59790.901702672534 / [d] Heliocentric exposure mid time in MJD                                                                                              Guide star information                                                                                                                                  GS_ORDER=                    1 / index of guide star within list of selected guiGSSTRTTM= '2022-07-30 21:30:32.3650000' / UTC time when guide star activity starGSENDTIM= '2022-07-30 21:34:34.0290000' / UTC time when guide star activity compGDSTARID= 'S6RH006730'         / guide star identifier                          GS_RA   =    217.2880521846924 / guide star right ascension                     GS_DEC  =   -3.413562419132499 / guide star declination                         GS_URA  =           0.20848161 / guide star right ascension uncertainty         GS_UDEC =          0.158152059 / guide star declination uncertainty             GS_MAG  =    16.31559371948242 / guide star magnitude in FGS detector           GS_UMAG =  0.07602140307426453 / guide star magnitude uncertainty               GS_V3_PA=    108.6764426833655 / V3 Position Angle of guide star for science    PCS_MODE= 'FINEGUIDE'          / Pointing Control System mode                   VISITEND= '2022-07-31 06:21:29.9140000' / Observatory UTC time when the visit en                                                                                        Reference file information                                                                                                                              CRDS_VER= '13.0.6  '           / Version of CRDS file selection software used   CRDS_CTX= 'jwst_1464.pmap'     / CRDS context (.pmap) used to select ref files  R_AREA  = 'N/A     '           / Pixel area reference file name                 R_CAMERA= 'crds://jwst_nirspec_camera_0007.asdf' / Nirspec Camera reference fileR_COLLIM= 'crds://jwst_nirspec_collimator_0007.asdf' / Nirspec Collimator refereR_DARK  = 'crds://jwst_nirspec_dark_0377.fits' / Dark reference file name       R_DISPER= 'crds://jwst_nirspec_disperser_0059.asdf' / Disperser reference file nR_DISTOR= 'N/A     '           / Distortion reference file name                 R_FILOFF= 'N/A     '           / Filter Offset reference file name              R_FLAT  = 'crds://jwst_nirspec_flat_0064.fits' / Flat reference file name       R_DFLAT = 'N/A     '           / Detector Flat reference file name              R_FFLAT = 'N/A     '           / Fore-optics Flat reference file name           R_SFLAT = 'N/A     '           / Spectrograph Flat reference file name          R_FORE  = 'crds://jwst_nirspec_fore_0044.asdf' / Nirspec FORE Model reference fiR_FPA   = 'crds://jwst_nirspec_fpa_0008.asdf' / Nirspec FPA Model reference fileR_GAIN  = 'crds://jwst_nirspec_gain_0025.fits' / Gain reference file name       R_IFUFOR= 'N/A     '           / ifufore reference file name                    R_IFUPOS= 'N/A     '           / ifupost reference file name                    R_IFUSLI= 'N/A     '           / ifuslicer reference file name                  R_LINEAR= 'crds://jwst_nirspec_linearity_0024.fits' / Linearity reference file nR_MASK  = 'crds://jwst_nirspec_mask_0051.fits' / Mask reference file name       R_MSA   = 'crds://jwst_nirspec_msa_0008.asdf' / Nirspec MSA Model reference fileR_OTE   = 'crds://jwst_nirspec_ote_0010.asdf' / Nirspec OTE Model reference fileR_PHOTOM= 'N/A     '           / Photometric reference file name                R_READNO= 'crds://jwst_nirspec_readnoise_0043.fits' / Read noise reference file R_REGION= 'N/A     '           / Regions reference file name                    R_SATURA= 'crds://jwst_nirspec_saturation_0028.fits' / Saturation reference fileR_SPCWCS= 'N/A     '           / Spectral distortion reference file name        R_SUPERB= 'crds://jwst_nirspec_superbias_0333.fits' / Superbias reference file nR_WAVRAN= 'crds://jwst_nirspec_wavelengthrange_0006.asdf' / Wavelength Range ref                                                                                        Calibration step information                                                                                                                            S_WCS   = 'COMPLETE'           / Assign World Coordinate System                 S_CHGMIG= 'SKIPPED '           / Charge Migration                               S_CLNFNS= 'SKIPPED '           / Clean Flicker Noise                            S_DARK  = 'COMPLETE'           / Dark Subtraction                               S_DQINIT= 'COMPLETE'           / Data Quality Initialization                    S_FLAT  = 'COMPLETE'           / Flat Field Correction                          S_GANSCL= 'COMPLETE'           / Gain Scale Correction                          S_GRPSCL= 'SKIPPED '           / Group Scale Correction                         S_IPC   = 'SKIPPED '           / Interpixel Capacitance Correction              S_JUMP  = 'COMPLETE'           / Jump Detection                                 S_LINEAR= 'COMPLETE'           / Linearity Correction                           S_PHOTOM= 'SKIPPED '           / Photometric Calibration                        S_RAMP  = 'COMPLETE'           / Ramp Fitting                                   S_REFPIX= 'COMPLETE'           / Reference Pixel Correction                     S_SATURA= 'COMPLETE'           / Saturation Checking                            S_SUPERB= 'COMPLETE'           / Superbias Subtraction                          END                                                                                                                                                                                                                                             XTENSION= 'IMAGE   '           / Image extension                                BITPIX  =                  -32 / array data type                                NAXIS   =                    2 / number of array dimensions                     NAXIS1  =                   32                                                  NAXIS2  =                   32                                                  PCOUNT  =                    0 / number of parameters                           GCOUNT  =                    1 / number of groups                               EXTNAME = 'SCI     '           / extension name                                 MJD-BEG =    59790.90101440972 / [d] exposure start time in MJD                 MJD-AVG =    59790.90101487269 / [d] exposure mid-point in MJD                  MJD-END =    59790.90101533565 / [d] exposure end time in MJD                   TDB-BEG =   59790.901738935936 / [d] TDB time of exposure start in MJD          TDB-MID =    59790.90173939886 / [d] TDB time of exposure mid-point in MJD      TDB-END =    59790.90173986177 / [d] TDB time of exposure end in MJD            XPOSURE =                0.045 / [s] Effective exposure time                    TELAPSE =                 0.08 / [s] Total elapsed exposure time                                                                                                        JWST ephemeris information                                                                                                                              REFFRAME= 'EME2000 '           / Ephemeris reference frame (EME2000)            EPH_TYPE= 'Definitive'         / Definitive or Predicted                        EPH_TIME=    59790.90101487269 / [d] MJD time of position and velocity vectors  JWST_X  =    91432233.15885499 / [km] barycentric JWST X coordinate at MJD-AVG  JWST_Y  =   -111795372.5374285 / [km] barycentric JWST Y coordinate at MJD-AVG  JWST_Z  =   -48851725.15440807 / [km] barycentric JWST Z coordinate at MJD-AVG  OBSGEO-X=    543883951.5359756 / [m] geocentric JWST X coordinate at MJD-AVG    OBSGEO-Y=  -1291914680.5669124 / [m] geocentric JWST Y coordinate at MJD-AVG    OBSGEO-Z=   -980661277.5527195 / [m] geocentric JWST Z coordinate at MJD-AVG    JWST_DX =   23.272172427678754 / [km/s] barycentric JWST X velocity at MJD-AVG  JWST_DY =   16.490742866232676 / [km/s] barycentric JWST Y velocity at MJD-AVG  JWST_DZ =     7.25207254677558 / [km/s] barycentric JWST Z velocity at MJD-AVG  OBSGEODX=    88.03731983349158 / [m/s] geocentric JWST X velocity at MJD-AVG    OBSGEODY=   -0.990697404781469 / [m/s] geocentric JWST Y velocity at MJD-AVG    OBSGEODZ=   102.68510052429568 / [m/s] geocentric JWST Z velocity at MJD-AVG    PA_APER =   247.52685151425132 / [deg] Position angle of aperture used          VA_SCALE=   0.9999036402975443 / Velocity aberration scale factor               BUNIT   = 'DN/s    '           / physical units of the array values                                                                                                     Information about the coordinates in the file                                                                                                           RADESYS = 'ICRS    '           / Name of the coordinate reference frame                                                                                                 Spacecraft pointing information                                                                                                                         RA_V1   =   217.48014127197786 / [deg] RA of telescope V1 axis                  DEC_V1  =  -3.4020979990013953 / [deg] Dec of telescope V1 axis                 PA_V3   =   108.66462974548851 / [deg] Position angle of telescope V3 axis                                                                                              WCS parameters                                                                                                                                          WCSAXES =                    2 / number of World Coordinate System axes         CRPIX1  =                  0.0 / Axis 1 pixel coordinate of ref point, 1-indexedCRPIX2  =                  0.0 / Axis 2 pixel coordinate of ref point, 1-indexedCRVAL1  =      217.32689786092 / Axis 1 coordinate value at reference point     CRVAL2  =     -3.4438063712335 / Axis 2 coordinate value at reference point     CTYPE1  = 'RA---TAN'           / Axis 1 type                                    CTYPE2  = 'DEC--TAN'           / Axis 2 type                                    CUNIT1  = 'deg     '           / Axis 1 units                                   CUNIT2  = 'deg     '           / Axis 2 units                                   CD1_1   =  1.1168332769444E-05 / Linear transformation matrix element           CD1_2   = -2.7037154426713E-05 / Linear transformation matrix element           CD2_1   = -2.6310490062287E-05 / Linear transformation matrix element           CD2_2   = -1.1117516351314E-05 / Linear transformation matrix element           S_REGION= 'POLYGON ICRS  217.326889916 -3.443825082 217.326023055 &'            CONTINUE  '-3.444180766 217.326381136 -3.445022929 217.327247843 -3.444666942&' CONTINUE  '' / spatial extent of the observation, footprint                     WAVSTART=              9.6E-07 / Lower bound of the default wavelength range    WAVEND  =             1.24E-06 / Upper bound of the default wavelength range    SPORDER =                    0 / Spectral order number                          V2_REF  =            321.26297 / [arcsec] Telescope V2 coord of reference point V3_REF  =          -473.851288 / [arcsec] Telescope V3 coord of reference point VPARITY =                   -1 / Relative sense of rotation between Ideal xy andV3I_YANG=         138.85295105 / [deg] Angle from V3 axis to Ideal y axis       RA_REF  =   217.32660176554984 / [deg] Right Ascension of the reference point   DEC_REF =  -3.4445081919480476 / [deg] Declination of the reference point       ROLL_REF=   108.67390046425132 / [deg] V3 roll angle at the ref point (N over E)VELOSYS =             28889.39 / [m/s] Barycentric correction to radial velocitySPECSYS = 'BARYCENT'           / Spectral reference frame                       EXTVER  =                    1 / extension value                                END                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ≈5`~≈dﬂ,≈7{ƒˇ
+v≈(/≈lÄ≈Ëzƒ«∫7ƒ˜õ≈å-E
+ßƒ6‚]¬íADF∞Â¬ëV CNëÒƒq‘C)]u√È”ƒwïƒ=ZÓƒ√√ZÅƒ[x√°XÂƒqŒñ√oTÔƒ s]√ˇê
+¬»*kƒ±hƒBWç≈ZÔ≈hTƒ£öœ≈.ÙøƒŸ(°≈+,R≈ìÏƒ~êæƒEL¯ƒ}¢”ƒ´ŒƒÑQüC›û3Bè≠ƒÄqfƒ[zƒÉì∫¡º‡ÂBeˇ,√Œ`Mƒ.ƒ/Ä√CrL¿  DWŸƒíH√*ÎÕ¬¢.ƒÅL+ƒp†S√E
+√]Çê≈E∞üƒõhµ≈0•ÅƒËÆY≈V≈Üƒøî≈'ƒ¶D˙ƒüÖr√a	√∫«Å√ıDEáxƒçXnBƒI ƒTãæ¬’·…B)˘ƒΩ1√Û˜xƒ≥&eƒ#øäƒ
+6QƒÄL"√¡Åw¬±úwCîÌπƒòÅÇƒ.|å√¬á⁄√◊f∫≈4Ú≈3◊≈Ñã≈Ì≈⁄¿≈.	≈9ñ≈·∏ƒè®pƒˆ¬¨ƒΩJ”ƒCZDBß'ÆC†Ò4C%©kCåø√≠º•ƒ*‹0√ÿ)+ƒO˜,ƒdùïƒ:a%Dqrƒõ(ƒb~Ñ√è¯‰C{“PƒÄ0¯ƒOí?ƒ%•)ƒù~%ƒµdV≈9Íj≈-Ë^≈1¢≈qƒ«ƒË≈»≈S‰ƒÏC∞ßƒã≈ÂƒOƒs‰ÙAåƒ`Cÿ›~BãÂ A∫π˙ƒ]¬√É?C+ÅΩƒsƒ%ƒ‘ƒ=öG√â?.√=ä˘ƒ •x√"ƒw√£<√∑ñt√ﬁ\µ¬r≥BIæ™√@E_≈<ó&≈*êç≈5Œ≈"¬»≈eÑWƒ¿ã]≈/ƒ¿i∂ƒùπdƒ¬ˆƒ·èƒRÅ√1_V√œÃÇ¬É÷OC≤©±ƒjı√BÏ&A∆‘ƒ5ò∞ƒAöı√,%ƒL4¥√Èu'ƒONƒ √ìƒ”¬t◊gƒZ"√p ˚ƒm¸âƒÛ.≈3#/≈S˛ƒﬂf≈≈Q„—ƒ⁄ Ë≈(‰G≈/‹’ƒô„'ƒµ°˛ƒ{¬Ó√ÏÛû√7¶Çƒ%ªpCôNΩC'(BÀ/¬|à ƒb?v√æ±ƒûPÃ¡Ü”√–™5ƒ ƒƒ]{√óà√ﬁr‰√∞ÏDòF)√*iƒ]/√¡¢ƒÀ≈Ù_ƒ˙˛î≈-çËƒ£:z≈-èn≈"˝≈‘åƒÊ£1ƒ¶B\ƒôi&ƒ´◊ ƒzü3√‹@g√+8√(íA¢âßƒ)“L√QÅQDnœƒCûƒRÁ√˙Õ;√—!˝ƒk•¬ y`¬ëlŒƒ /¬jÜ∫√p3Áƒèy®ƒVE|¡∑#Ñ≈%hØƒ§n≈YÕ3≈5˛ﬁƒÂ≈ƒÂXr≈?ï–≈Ú≈Ä¬≈Îƒ@ÅE{áƒ-|ÙB‰∆√£.!A∫'¶ƒ{O5ƒää¬oÓNƒØ:„ƒd’√œpCƒ5√ñ©ƒWe√aº≥¬ÿÀTC´ T√^;Rƒü^›ƒùå[ƒCëu≈G¨Xƒπ82≈A≈*±¨≈	°˜≈˙s≈Bvƒëy√>SƒCd√˛ºb√*¨√^§rCå‡C§gºB≠[√óΩ≤ƒL]Ú¬ÀR√‚˙ƒÅQAiµõB†pÕƒúπ⁄CÒ≥ò√N
+î¬•Ä√ﬂ›yƒm‰ƒ/úêƒ<≥oƒ∆Á≈Õ∫≈@Æ≈WZ≈≤≥ƒπöjƒ“ﬁ	ƒΩQ≥ƒ¡ë~ƒGoƒû¢¬ƒË§¬ÂH˘¬‘ 1Cp%TD≤ zDg ÏD
+zDF„8DyC=Uñ√ÛA°C‹£°Cπ~Ì¬ÿ∞C#›ÙCDÇC√>˝Csç—√Ù≈≥√Y≥√π?‚√∆‚∑≈,%≈RDG≈ÑÓ~≈kYƒÙ∆ƒÌ⁄Eƒlìó≈)ïƒ∂†}√ˆ¯D&·çDÅvÑCµÙõDÓDDúX{E9ÑmDçG≠CÒC≥D¶º1D≤ÿC≤$áCË¨@DM·ŒCÕ∂˜D¨∞√ÎƒöˇÓ¡—{.ƒÜx∞ƒ82Zƒù8Å√Í‡´≈M{ƒàÉÖ≈aë≈°ƒÈ÷X≈ÔÀƒÙìÜƒ«D∞ƒï¬ƒÿ·CˇÜ˘DÍÔ∆E"ñDßE'D\5E3)ÇEXÂ%EZEªıD\≈hCø(¡DÒ√éD®Ìa√»ØÿDı¯B£ÇKƒzßÙ√˜Õ3C[:ƒ
+ìZƒõÁ√±"ÌƒÒuø≈—£≈IL¡≈|ƒñjå≈hç≈<¯ƒﬂË]ƒ™}a√ÂpíC˝çùDπEΩ]Eq»E 0E/M∑EúçXEõZêE®ÒºE0)EI≥ΩD˘OgDK‹|EG˘CßÌ∆√¥-≠¬GRC¬r ƒ2jÃƒcIj√,˙Êƒ;¸Üƒ«ﬁ1ƒ±˝	≈V(ƒ≠⁄^≈$ƒ¡¢%ƒú§0ƒKªaƒ≤√≠ƒ…≈Ù√qèDMïED≈Eì=˘EÇØE≠¶kF<∫	F/BvF!+{Eº¨{Eêú√EM7ÜE≤D>ˆ∑¬ÿ2Ó√÷ƒ.-W√‹9@√ÃH=ƒ‡ƒ8Æd√ÑG≈atƒ¸•≈9òÑ≈-€&≈JÉ˝ƒ®˘ƒ∏Ê4ƒ„	fƒá(öƒõ1ÅDHñ´D,E3çEá|=FÅFA—F~ZF≠ãFﬂŒ>FPd±FäE®6$D·ûC87©C¯~ƒ√¯ﬁƒúäƒÁ√ãUaƒàlƒ#í\√&ˆ˚≈5Á7ƒÌË√ﬂÆ≈.=≈JU≈!?∫≈ëû≈Ó‰ƒ]ìì≈ ˝éE
+=SEF@rEy
+fEŒlF7ãFÃ!4G£∏Gµ|GÃåãFº2XFÇÀºFÜE F/DuD>¡º?ûsaƒÑ_¬Ÿâ√ÔùA¬ÕA∏√æ~Ï√@êB≈4…≈u”≈"“•≈iü≈
+4ƒ”¶≈ñé≈/≥lƒùıƒJfDeÌºEY⁄Eîò/F+Å˘FÖêFã'—HèI©"¿Ic|“G≠÷˛FòÊsFëpEüñ DzÙ‘Dá%C”ÿDLßQCèÁº√¢yñƒ6J~√‹ï%ƒâ‘§≈Tö|≈$ú±≈%—ƒ˛aœƒ{+Îƒ⁄Ö∑≈e|ƒoÖ·ƒÜ“√Âk%D∞hüE)nE¶ÁÿFhF5>F–°NHıZI≈Ï€Iv$G~‚Fà‡ªFO¢.EƒæœEOyEO@DMO≥¬H·ä√ÇGƒz0√ùX ƒ:Wã√‘Nƒ·¡ø≈[¯≈≈!'-ƒ„n≈x‰≈Qöƒáïƒ¿7z√ªD¶¯DÖ«ÓD√ÔEà\EÂFG{FÕÀBGΩ:‡G°?ñGR;FH£∫E◊ñEZŸE(ÁûD¯wŒDp{›Cñáó¬cÏ√´®.ƒï–∞ƒ-≥ B≤Ã≈(<”≈Û ≈»Îƒ‘áƒØë9ƒâÑƒã4åƒ=±¶ƒØ‘€√À ôCzùD•U„D3±÷Ed¸¶Eåˇ/FEÔ/E ΩFõd‹FîÍîFúî-FfÇ*E¿∆∞E≠€D∂π‰C©òeDõ¢6DÒ˜√l	√~9åƒZqÿƒ<õƒ&p≈U°˜≈‰≈4µ‚≈+ﬁ≈!mƒñß:≈
+∆P≈,¢ƒ¯âÊCå≠Cå¨:¿  D=ÂPDﬁ¸ESHEëÀKEg#ŸEŒ,FU F≠1Ew)”EÖÚ†DÁ^DdVyDâO‰DG˝¬Ë"∞¡–¡gƒè@ƒLÒƒ£txƒ=Ÿ≈ÎQƒ∆%ÀƒÏ‰ƒË(nƒé‹ƒÒ[;≈RπƒE÷ﬂ√eÙôCz<h√˚≠Dí’DÇÕﬂDèÀìDâ}ìD≤+E
+ÊGE∏„EüÿîEƒﬂuEi˝!Dß¬˙D·?‹Dÿ∞Cä„sB€ÍÉ√%‡Ê√•pÉƒ∞˚ƒÇmƒÇz_√·V-≈Q°bƒ„r≈I4ËƒÙÆU≈Sr≈ YƒÎ†
+ƒ¥üôƒ©M√.D]¢DâWVDYoUD€DÖSADˆßlDrC›Dº,$EÜE}%rEbS-DSáwD?:”BÀ~ﬂD$òÀ?†»dBßÈªCÇ"√OÚ~ƒöÜ4ƒøhÉ√«í≈3‹ÙƒÒï…≈F≈,oŒƒú_≈ôƒﬁS»ƒwd“ƒí`¬gf-√∑›PDGÌÎC∞ò‘C¬ÁìCF›!ƒ◊ƒ¬°¯9D∂E˜EÆ‚Eˇ¬ET"}Dä—hCß*Õ√Ùf
+√éﬂ>Dø„Cﬁ]¸CÔSG√b˝UE\¶¿√¡¸ÉC±YÎƒû1õ≈(Ænƒ˛ƒz≈B:ùƒ∏%ä≈}øƒ‘ötƒúËŒ√çéúƒŸ⁄òCë„‘Cı∂≥B°∂∫DWz√9œˆCΩÏı√Æ¢1C¥•DZ5D˝=D0DûD$6Ë¡ÙÃ√Ó˝√|√‰œ≥Cj(•¬•`¡‡ò±ƒm˙çƒ<õƒXﬂƒ…=:≈~≈%≈K≈eR≈Ï≈Ÿ÷ƒ°Ôrƒ)ÕÑƒd∫çƒê–ƒ“Æ√ø—HCÆ ŒD`ˆƒQu„√>≠√Úqx√µ[œ√7c√\Ö€ƒ]	⁄√Ñ}ƒ{á◊ƒM°'√Ì∂ü√ª˛˙CIM√:k/√PÔ¬Òﬂ'ƒiJ›ƒ=ﬁü≈ r≈ˆõ≈*“≈*]˘ƒ{íËƒ◊üq¿  ƒÜ «√-∑8ƒ√Ù¿√Sû¬^ΩÆ¬(57ƒ@‹ÙA\§Cà∞!ƒDÕŒ√è⁄CBπ90√®˘j√´çíC!Íêƒàˇ1ƒ%ÃtA‹S6ƒú⁄J√î¯yƒxJÁ√o•!ƒ
+ÒF√◊ßvƒ∑F≈GıŒ≈(≤B≈&/tƒr~Êƒ∫!&ƒUºnƒ5Â?√?m|Cïµ√ îƒ)8£BI†◊√é√Ë¶C@Èè¬‰πEƒR&Cˇ)ÑC=o√AíÊ√ÛlwCAÍƒé∫E√‹%§¬Æq?ﬁM∆√%â¶C76&ƒãtÓ√x“Ñ√ùÓƒì!“≈Q¥Ã≈Rn;ƒ˚Rn≈ä¿ƒÚ∫≠ƒÁçE≈(ƒÔ∆ÒD!bƒ7•«ƒH¿(BjπC`Cœ√û4kƒ.±ü√!!÷ƒE/\ƒ0ˇC;í√ƒ(∆{A€¢≥ƒD•YƒÉO¬ƒÜfòƒüyCy›D`¬$fWB†¨√¸ÑƒNC†≈4M$≈Z`%ƒ‰˘≈ßƒÇ=≈<ˆƒ˝Sƒë*Aƒ}≤óƒ©áCá}OC÷áq¬ÀØCîuà¿Ôˇ‰ƒNÈƒLoÜ√°
+√√ÄY√áı˛ƒwƒø,¿ËƒãFƒû6 √˙c~ƒ¿ï¬JûB¬Ä˛~¬AG‘√„ƒ7
+Nƒ:<}≈õr≈géøƒˇvö≈1‚ƒ≥2rƒ≈πÚC√Ÿ.≈jqƒπ∞ƒîy·ƒêhÂCçKtC<ë2C∂≤∆Bè®¶√¥aƒà>Zƒ(DlÁ√«Ó¸ƒ0à$ƒ?mäƒ	˙Ö√©©ªƒ*˘†ƒﬂê¸B¿B
+ƒ=–ƒ_Ã"ƒ™„√‘⁄[ƒ/Ù                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                XTENSION= 'IMAGE   '           / Image extension                                BITPIX  =                  -32 / array data type                                NAXIS   =                    2 / number of array dimensions                     NAXIS1  =                   32                                                  NAXIS2  =                   32                                                  PCOUNT  =                    0 / number of parameters                           GCOUNT  =                    1 / number of groups                               EXTNAME = 'ERR     '           / extension name                                 BUNIT   = 'DN/s    '           / physical units of the array values             EXTVER  =                    1 / extension value                                END                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             D)mDóDD®DjºDπ,DCAD Õ†D	}jDnˇCìQD
+|íDÅ}D¿≤D‚¯D⁄DÇ¬DÏ›DRCDK¡D	Ç˛DlÊD∑D	†;D\'D»D[ÏD©¨DÔÓD
+C¨Dâ∆D ÚD#€@DÈ∫DÙD	¡öD
+ÅD˚cD	\DëDüWDÖÉD™÷DılD!˙DLbDDòDÍD)¶Dí´D£uD
+æŸDklDô¸D Âá¿  D≥≥Dõ+DDJQD†D]D\D£sD5ÁDò≤DJDrπDr”D ’QD	\~D¸µDπDysD;üD9÷DŸbD;∆ŒD™!D	ÿ DÒDÒC¸˝®D?mD∞¯D¸?DTD…9DáD	ûùDÅHD0ÄD®ÃD	 ’D{£DgmDYDÍ…D+ºD¢øDõWD
+÷De@D@‘D‡!D¡tDŸ˙D Ñ(D«D¡¯Dó®DÕGD‡«Dø\DiÖ‰DØìDÌıD<	D0D<D∆Dè⁄D¨⁄D∆DqáDïDD¬ÙDé•D
+ÎCD≥DìD
+¬ÚD| D3}D5‰D
+¨D õD+∏Dµ D∆(Dß D
+œD∞òDóCDÓ@DY√DﬂID“DbÖD	ÑD£&D&[ÒD©ED#ÎD⁄DèV®D´/D„fD
+¡Dƒ˙DmD~æƒDæ-Dª>DõDQdDMDtºD˛pDπD
+(ÛD¶âD
+w˘D≤WDoﬁD
+6™DòuD˘’DÀÂD	¥$DùÑD∂ÛDÆEDÇD`DÓòDåÕD{ÓDˇŸD=–D≈mDÎ`D	d2D
+∫Dê4DpD'qDÈÆD	≈D¿ÃDjÆDLbD ◊D
+ODn˘DÕD∂≤D>'Dﬁ°DR™DoÈDGoD‹ãD
+ß:D}‰D”µDœëCˇìDßzDÑƒDuCˇıÅD´∆D	jrD∫fD
+‰˝D	|ÂD8PD;˜DÌD>ˇD
+îDy;D
+∑.D	ÏDÇ\D|D•'D	D&RD∏@D˜ÏDWKD«†Dõ]D09DﬂÊDJ…DËDníD'=D”„DiÿDEÔDÑ0C¸˚+DÒ∫DŸ@DÀkD˚4DW‰Dâ∏D∫ÛDâﬂDØŒD=    DÄ∂¶DeÜD+“`D'C˛ïuDFÓD®;D/àDß{DŒ∞DuîDÄ[D÷ÉD@D–±DuDËˇDÛûDFcD
+ÍâD TnDÈD]D
+S–D
+¶öD{aDµ.D†D'¬DpãDDƒDW´D>óüDƒˆD◊rD»©D⁄DjÉD	ç-DÿÓDlmD=4Dî§DTÕDì˚D˘D˜°DøõD«ÿDƒ~DÕsD
+å˘D¸}DƒLD¿∑D1uDdDôD)ÙDÎD∏ÁDß≥DD¸D	$D/{D‡¯D
+ÿAD¨ÂDQ+DËüDpD®D4›DwD(EDÚDFTD
+¶PD	§úD
+ Dû§D/˝D	Ò§DL∫DäüDpDõóD⁄D	.Dã$DãDÉÿD∏ÂD°D#ÎDöÍDó[DıÙDf‡D|“’D&óDﬂDEDj D›DP¸D$¯DYDd˛DÂD+§D‚7DsD öDRwDÀDGÎDFÎDE DÉ0D´˜D™@D ¥D∆“DnED
+˛êD~3DYÙDáDzÉDãuD	∂îD,≠D#6zDr.D˚OD¬òDÂ∆DBD!üD≥∂D;\D$NÊD	)ôDDb
+D:˜D	•°DCRD_ D
+†
+Dó\D
+1GD”ØD‡¬D®tDı∏D‚D9DøoDòpD!˛±D!∏zDÛ¯D'dD<fhD/D.º-D@D&9˚DËAD∑	DWåáD	Ω§DdDÆŸD	ìDÚuDΩD‡%Dì-D≥ËDûD«4D/NDÑæD9UD }≈DÄ\DF–DK≈D€—DqD9úD$â_D(ÉD/n¿DSËDFÁ˘DJ˚D1L´D0 2D#“…D•`D?ıD}DΩyD®fD3ÆD¯¡D\$D	QDˆuD	XCD°◊D˙®DÁ«DE∫D <-DQÈD	«ÎD	‹√DTÙDáDRû{DÊLD$©6DGùJDK£ÚDk\DÉÇñDê(€DY¿ÍDED)8®DBàD.‹Dx=D
+≈DÄãD.m®D
+ÇÖD≠¸DÅDCYD≠GDë8DîhDQD&D	∞pD*D	ˆ¶DD∏qD‹/D≈ºD(ÎªD3båDZ˚‹DâbúDùÔJDØD>%DÇ¯DDeTD@ëPDV9D”HDîÜD¥sD
+ﬁõDD?¶DädDBóDÎ¯D,KD	 ~D›¬DjECD_DåïDŸöD$D€DGHD*'DÿED&CFDIm˙DmO“Do«cDqMDÖ©‡Dà^“D
+6®Dv	pDGU§D-±HDq…DZÌD
+cDèîD	¿DSŒDõDŸDË<D√dD»hDîıD ¬ûDÿD_~D@$Dh·DÙDú'DpD¡ôD+”jDAÚDGÕ”DÉ‰µDÄ}YDäß’DÖä=D ~Dg3úDWEÎD5ÈD(πAD:+D£DID§aD<gDõŸD	Ê"D«D”ñDu•D	8∫DfàDbáD∫sDN;D4D’4D⁄DøöD?DÕ†D;æD3%jDRÏ.DÇßÇDÜXÂDˆ=Dì8√DTcâD?∫˛DnD\¥D,D;ID
+VUD˙D		DN~D5»-DdDÛMD◊ˇDÔDßÙD	NDö„DÅoDªDÏzD8"¢D¶ÔDê}D(«D!qD$]DL›MD2=£DpùñDtß=Dv◊ODhíÉD]QD(3D!åD£CDŸ=D	˛KD”ÇDÆ=D•‚DlÌDΩÌD	¬NDÂ‚DUD	«ûDN‰üD
+ªDÊeD	8ªDDàBDNt¿  D%zDˆÍD»3D1âpD%Å∫D/7ÃDZ’ôDHÛ˜D*,lD(3cD≠ÁDùDUjDE˝D‰,DjHDıSD^ˆDvDgoD
+∏qDÿíD]KD˚ñD0aD∫”D
+√Db2D·ØDD=˚iD+.Dâ`D÷JDπ[DJõD‚ËD1e$D*–ˆD8‰D1—„DmD„UD·DÊ¿D™…DâDSND ΩßD£DöDÛXDH§D¯DÚDçÁDdıD
+kÛD´ôD‡„DÎeD~∆D /DcD± D|DE#D7œDÏYD3ND
+¶D%xùD8D eD∏ôD—JD˛HD*DSsD≈DΩ0Dã DE≈DÓDID
+¿·D	aÅDódC˙õ\DP•DODj&D„¢D¨ﬂDv|D	ΩçDí◊D„ÜD9›Da‘DÍDT¨DøãDÿD #XDZ£D#DD39ÉD"åD—)D'J|DPeC˝_ÑCØÜ"DˇÁD
+4D»D
+:øDËËD	ΩGDÃ>D
+D±DÛDÊÌDA!D2hD⁄¨D∏\D)DÔiD≠ﬁD«D<Do†DkD6zDvDÙ	Dö+D~.D	|˘D	b0DrDÌÌD)3/DW]Dˆ°D;ÁDDLdD
+DD™ÄD	zDfπDPÀDÅ D,]D}“DJD£±DPADø∫DË≥DÇ¡D¯mD£DW°DˆÙD∫sDPDCD·WDWvDœFDóíDÒ’D¸D7DwÏD¢˝DN‹DD¢gDúD‘DCÖ¿  D
+cƒD„ODôD	Ó˚D–¬Dv^DNxD‰D1–öD
+D
+OED9ﬂDe≥D(ä¶D
+≠ôDDæ#D
+;ÏD^ODODk˛DEnD—nD9~D¿∆D
+9D[åDKfD ÔC˝÷DöD2<D∫øD≈DSÈDZlD7UDõ	Dû3D
+TﬁDoòDñöDH’D
+˙ëD◊DlDÂ∆Dﬁ§D˙˜D	„ûD÷_D#∑DõèDó>DÅ'DªâDnrD3D
+ö™D ÍÊDŒwD	&lD+Ω⁄D√D™D-ËD
+®üD
+ﬂèD	 `D’D∫aDÖD%™DääD,DˇﬁDFD®·D:∏DÈ@DKÖDz’DÂ'DóDùD	vDïHD'ÛD+ÏD∑ïD™õD"hÈD
+¸êDÖD
+j#D52D	CyDW?D≈AD
+FD
+IìD\ËD qD¬ªDπ"D+´D
+\MD2∏!DzYD \rDé›D^PD›	DD4NDcáD&mD¨ÊD
+ªÑDπ?D√óDõBD	èDD:„DﬁDtÀD©oûD |D
+pD
+¸€D¯íDR’D=(DøMD9sD$ÌDÛ;D	‘D-ØD	ãD~àD4iD\nDÛ&D˜DO∞DQ†D
+ÛáDR;DÏüDÒnD	CU                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                XTENSION= 'IMAGE   '           / Image extension                                BITPIX  =                   32 / array data type                                NAXIS   =                    2 / number of array dimensions                     NAXIS1  =                   32                                                  NAXIS2  =                   32                                                  PCOUNT  =                    0 / number of parameters                           GCOUNT  =                    1 / number of groups                               BSCALE  =                    1                                                  BZERO   =           2147483648                                                  EXTNAME = 'DQ      '           / extension name                                 EXTVER  =                    1 / extension value                                END                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             Ä@  Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   ¿   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä@  Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä Ä Ä   Ä   Ä   Ä   Ä   Ä Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä@  Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   ¿   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä@  Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Å   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   ¿   Ä   Ä   Ä   Ä   Ä   ¿   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä Ä Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   ¿   Ä   Ä   Ä   Ä   Ä@  Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä@  Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   ¿   Ä Ä Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä Ä Ä   Å   Ä   Ä   Ä   Ä   Ä@  Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä Ä Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   ¿   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Å   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä@  Ä   Ä   Ä   Ä   Ä Ä Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä Ä Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä Ä Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä@  Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä  Ä  Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä@  Ä   Ä   Ä   Ä   Ä   Ä   Ä  Ä  Ä  Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä@  Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä  Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä@  Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä Ä Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   ¿ Ä Ä   Ä   Ä   Ä@  Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä Ä Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä@  Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   ¿@Ä Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   ¿   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   ¿   ¡ ¿   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   ¿   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   ¿   Ä   Ä   Ä   Ä   ¿   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä   Ä                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   XTENSION= 'IMAGE   '           / Image extension                                BITPIX  =                  -32 / array data type                                NAXIS   =                    2 / number of array dimensions                     NAXIS1  =                   32                                                  NAXIS2  =                   32                                                  PCOUNT  =                    0 / number of parameters                           GCOUNT  =                    1 / number of groups                               EXTNAME = 'VAR_POISSON'        / extension name                                 EXTVER  =                    1 / extension value                                END                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     G®‚Œ        Fÿë'    Eﬂ ä    EΩF⁄                                                                                                        FnVœEıj                DÎ>ã                ¿  Fõcæ                                                                                F”<ó    EZC{        D®=O                                F$¬?                                                                E9≤‹F&ÇEΩ™Fáø                        G
+æ–            FL	                                                    FWÁ“            D%ëFvE¿/DNè+        E±)                                            DŸ˜Œ                                                                F'Â        DK)∫                                                                                                        F-E°l EuÄ                                            G'h"                                                                            D&Vr        F˛`˚                                                                                                Gì`ú    E\@˜    D6‹                                            F5ÈÁ                                                                    E∂XùF&9ME1<j                    D˘◊E,˜¬    Fç]                                                                                E„ìWGfë¢FÌöæFîú3FŒº
+Fã)iE«¬    Fdœ—F7*    E≠öE”˜8    F>¢                                                        F®  G fFB‹πFò–aG$íòG”B~GF‰FÉÀ≈G>XSG@°ÀF6'SF7–F’õVFh“F©"ö                                                                    F{´Gàˇ GïG)N⁄Fëû G¿ƒâGÍ=ıGëE7G©„íF„õåFRêGjÉÌG?SB    FííxE6«y        E¶	c                                                    Fã,ÈG4G°º∏Hÿ∏G¶?iG¡ÛdH*ÁH2Â‰H.kﬁG∫s‚GˆÍ‚Gà/ˇFÙ∏‘H7F.1ˆ                                                                        FÂÂÒGåìEHq+HVSH3H«ﬁ}HÆ&ûHØRªHM†tH7^jGÓºœGéoÓF∑÷‘                                                                        F›hàFµµëGΩ≈«H7|H©@eH≤WI›I>õŒIu∞H’£H£ÛHH)≈†Gg+E≈±Fè“<                                                                    Gì!îG«Æ)HKHHhˆ∆H◊⁄üIb€ìIõÌ®        IF≠íI
+ókHçuG≤ö≈F¥JHF‹™òB1›                                                                F˚”pG⁄X±HÓ{H™s*Iœ•I?                IÖvH¨∆íH+á:G˚»Fîx?FlˆFÊÃØFÑ<                                                        GP
+ Gªµ{H7PÚHõ…¨HÆıûIN¢‡                I¸6H‹â7Hi_∫G‚'G∞˝øF–§Y                                                                G;a#Gm¨GOÜÍH∏©HoÑ_H⁄ögIFç        IÜWôH–íXH~ÖíGËX√G¬òöGèØF˘—ÚF)Á^                D©ìÛ                                        E©4ÅG%hF≈€€G¸d∑H†◊H¿¯uH_~ıI o0I$]¶I+CoI˙¡HJGôªaG;IgFBÿﬂG!êkFüÕª                                                        FÄ>Fô¶¿  FŸ®uGt≠øG›‹H"⁄Gˆò˙HK|6H‚‘∂H©ÕHäûHÛ‰GÄY FÓÊsGÊπF™Ω                                                            F	Éò    GWbGπGêµG£∏G1‹YGü=√HQ%2H+ÜHi6ØHÚªG=n∏Gf'ßGOéFÀXEzî                                                                FÔÆGF€Gk(èG	OvGÜóåFÁHÇGWÀÄG™_HGÂœqFÂs”F“VSEYµF¥≠ëB"ÔîE7EÒ‹ò                                                            F⁄lWF,8AF^≠E›˜,        GOe∏Güì™Gê∫·GÁ›¨G"íKF7œ±        FóèèFn∫UF{ Á    G±Q    FBÇ&                                        FqWFê∫HE2ÎF’fÈ    FBi~    FP2F¯1KF¢;∫F≥{RF•´!                E˜¡§                                                                    FB\GW=                                                Eªö                                             ¿                              C›mˆFç4        E7        E±?«        DVw˝                                                            E∏≤q        D„Qk        E’◊õ        FãâYE”)        Eﬂ/            BoCÀ    Eƒ_                                                F∂êp        D¸ƒmFÌÎFlAÍ                    E÷•Õ    DmΩ                E®9Fí≈    E;$U                                                F*PFuQÂ    F+Ø∫                                                                                                FUæ                F„RE√0XFBÃ¸E+5            G	–∂                            ELÓ                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    XTENSION= 'IMAGE   '           / Image extension                                BITPIX  =                  -32 / array data type                                NAXIS   =                    2 / number of array dimensions                     NAXIS1  =                   32                                                  NAXIS2  =                   32                                                  PCOUNT  =                    0 / number of parameters                           GCOUNT  =                    1 / number of groups                               EXTNAME = 'VAR_RNOISE'         / extension name                                 EXTVER  =                    1 / extension value                                END                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             Hõ≠RHàB9HåÇ∆Hée~Hã'HèÈ§HõÊOH ZHìÆÚHç0«    Hï’HÖâHë´öHâı±Hé‘XHö>èHò2øHÇ®HÇö›Hì∫ÌHÑÂèHèÂ<Hì˘∆Hç	5HÜ!ÌHÑ¬˙Hán,HäúHïZHë•YHävÄH—¡ﬂHåbHêf°HîAìHå^ Hêv3Hí∫RHö]H•´«Há#‘HëÎÍHíã[HÖvHã≤0H§›éHåH§†jH™#àHäõAHñd†Hø&2Hâ^RHÅÃ©¿  HôﬂHâ`≈HéôHÑüHë‘ÀHóHåtºHâqÌHêÚ°H£XFHà∏”Hç8öHç8–HÅ¨HìhAHåAHáçˆHûïÍHõ’uHóo∏HÖ√ I"'Hâ«HíΩäHägÔHà,Hx≥‰HÇÅ˜HÖpmHå@%H®€Hò®EHåyHHìˆMHòLHÖpÀHëÁêHíËQHègDHàı•HäÎlHõ#FHéæPH•≥àHú®˘Hññ„Hã∫Hó~ÓHâÔÃH£¥iH∂á%HÅÿHÄ¨eHä»9HäíHâr◊Hé ,Hí¡IUˇHâãHé;ÛHÑÇHúä9Hµ¡Hö“]HÖ,‘HòïZHä7√Hâ
+åHèùâHípHçsHHñƒ˘Hé¢…H¢D”HñmÇHã4kHéŒ∞HêÚúHó	/Hí®HóQHí‰HãŒ˝HûÆñHÜ»úHÜFÎHè:}H§ÀHóµ3Hâ;…Hô@mHçíHìΩOHçûgHÿ6∫Hâ}ˇHÇJoHêÜI†É⁄HÖdúHÉÕÌHãÑåHâ∑sHê∫MI}Hç◊HHèÓHòCÉHä€XHójHç<‘Hé^µHó)„Hï YHãåÓHïÀ"Hã•ñHèNZHê>HçáÎHíîÕHè´«Hî$öHçíéHãØ6Hè“áHõàHó¬ÓHá¸HÖ&úHâ HàØHûDH¶{Hä'Hìx…HñZaHøÄ"H∑ÓcH†-HåHHí 0Hòï›Hã
+HàΩ∑HêHïr«Hã˛HöûaHï˙H•*ÁHâÏ∞HÜªjHóÂpH†aƒHÖ…vHñ1oHòËHê!ÔHáº.H&<HâzGIÑzTHâ¡HÎHâÉ/HìÜ5HçœTHñ∑\Hì≠”Hàî=Hé‡öHêWΩH©b—HñÚHëÇHñTHîúˇHâ-bH´fáHöäHíø˛H◊£Hç –H¶uíI-%HçÎ/HãuôHàÉáHí]PHéˇÎHêMGHëkUHåö3HãÎ≤HëaBH∞lHò†HyˇsHàëHíOH±¶HéW·Hà’ÇHçhÌHíVH≥gﬂH£åÄH√û∆    IppéHÜ‚H‰ÏÒHâ&æH|vHå‹©HãêwHôàHú√◊HêHHç>öHëëCHâ€÷HüÊRHí<ÕHèYBHäü“HäEHäƒmHñ√fHÄ©Hü·HçHï|Hñ0HçJÀHÖyHçóˆHôwHöìHéÛ2HåˇÀIÂjHòûıHâ¡Hå˘ÿHèEöHÜÏ\Hì–—Hüj¿H†¥üHów
+Hº÷ÆHè⁄{Húò±Hô}H¥l HáõQHá¨FH£ªIHí5ﬂHï¯ïH®…HöŒîHã√ûHåØ†H¢"HéûYHæÜQHäYSHçÃ.Hãè\H§ﬁpHíÔ2Hê‰¯Hé íHìmHí3;H≤¶Hè£Hëï&HáÊ.HáÉﬁHè]HÖuﬂHäß*H√µ≈Hì{oHê≥UHîËûHöﬁÀHêÊHî©H∞|H†¯RHê¿∂HòD™Hö˛ÖHí∆»HÉHçkﬁH≥YôHèÈHóH≠≈©Há=JHåûHäS¡HáÕÈIofñHå Hì–H£É HîLBHÖ'BHá@áHèHóH•ößHêáHåÑäHê‹ÀHùEÚHπå|Hö‹qHú„Há≤¯HÑö=HÜ£PHä¡ÀHÆ£ÚHëÓTHè Hä3vHçÈ|HãáHñÓ·HúhÖHöÌLH¢ÊHé~Há[˙Hã˜Há∫HïçYHä*ÏHå]„HåëHÖÄ7Hãè‚H¥(ëHâì§H~‚√H—|–Hí˚HõV£H§œÕHór,HîdHÜõH•ÇHñ!›Hß·˛Hï2SHömHùB∂Hû˛üHíã˛Hå	^Hê˘VHòºHåX'H§ïÅHäÊ¡HíH™jûHøŸûHï¯:HóRøHè√
+Hö#∆Hó·H©MI:äHé«|Hç⁄HãûIHÜ%öHêc9HáñHõ⁄Hò2NHÉmúHâf‰HçÍKHäî_Hò÷HÜásHÄ¸Hò	IH´√ÈHõ˘HõSHê$ﬁHàÄÇHà»Hñ-EHñÓ/Hî!]HÜ±HíèëHé≈¸HñQTHï˝ Hó:»H∏(òHåÅîHâß·HÖ^ÌH§∑,Hå8‘HÜŒ€Hí«HÖ˛xHì_-HânòHíñèHín*Hå⁄$HÄxvHà…%HîO,Hî|HèkHê›ìI'ö∑HåTHå6ºHéoHëÓ|Hó
+Hü?©HüDÉHúŒ#HãlˆHä‘‰Hä>$HüRºHàÇŒHïøH†·∏HÌ≤~Hï·ÛHòlÃHåp⁄H√ÆhHáuòHçx≥HáBpHä⁄êHàGÇHî§HäâêHî≥◊HÑ*iH¨ÀéHèbîHâ9sHòFÿHÜÍâHû…7HàcHõƒbHägdHÇ`Hä≠åHÑ⁄<Hî?ìHã	©HçyöHëçHè⁄Hñ©ÇHàKkHó|]HèÜÄHë£HòÙ1Hà{iHíÁóHüuáIVb±HåjHHÖ&)Há–ŸHéÆHã˙§Hä∆IHÅiHâöjHçbHíàôHñZHà≠¥Hö=IãìÁIëIƒHï=ÚHõ·[Hâ•ÚHïÓèHây”Hêü£Hçw÷H†THè∫HûB'HåZH¶ŒfHêMÉHèˇRHùæHèú„HÅÜdHåVTHä¯∫Hä∑jHãIHäWQHÖEÓHüV=Hï˘∏Häˇ√HäËHàÌ®HÇY+IÄ˚-Iñ2øIãQ‹Hò´Hì£ÔHçÉœHç÷„H•ÁHèˇãHê∂°Hår}HãàlHÑÇÕHãvúHîê>Hò£ÉH∂w‚Há:HìáHûk–HäˇHúÌ‘HóúHä4ÅHé«Héö©H°AHìaHÖ`©HÕÉ´HÇ¯ÅHÄˆFHàXíIç^Hõ<ÄHãÛ}Hè◊¨HüÓXHã{»Hï¬lHò0…H£›Hê3&HêsNHí€‰HåÏáI¨HéãÈHäùHáÕäHêø£Hâ{CHí‡¬Hû‡bHèsâHõÅ„Hé8’IqŒHÜ‘UHÖØ≤HèN%HåÜªHÜlµHÜÍoHàtHÉqTHä„'HÖ~"HòûAI—⁄Hï§êH≥e≤Hõ‘Hë˝ëHä«uHãÍÁHè“vHè¿¿Hëg’HãΩ HîCHíjHô⁄@HîNÜI'4ºHîÏHé,HìâH†ﬁ^HäÕ˚Hào¶¿  Hê@™H©SëHçÄqH§—ßHòZπHäêHìL?HísfH†xøHìHö’HååûHöhËH®&;H°¡iHç&ﬁHä—Hä˜ûHô^IHú65HñVΩHâ‡HÜ—:H®«‹HàÉ⁄Hâ¢cHïªHÜ€JHá·ÄHíÆpI˝0Hé∂IHä@ÂHéHã6ÛHáÚ(HéÕHçGnHéh†Hî/HµsHÉ©ÇHïmH~÷ÇHçıúHª[[H•x˛HàÃHÅ|fHôUÍHçã]HàÊHóèÓHä@|HíÑ)HãYÅHàâHï±HÖeuHí_mHáıÉH†›¿HîÕHHú–∏Hï‡ÓHç«úHå˜úHâ˚CHå≤0HêùHHëHÛHí^„H˚+HüØHèƒVHåL HòÛCHÑXÅHá^HàBHáñUHá/HëiHùåHHà*ÁHñiHìsHáHîHuSÕHäŸ…Hå''HÜÎùHé&1HâÖvHö#úHÜíHÜHòë¡HòY∑Hä˝óHØ˘HùøÌHòHçî˚Hé`¸HéyÊH£dãH˙ÚÙHåê^HëqÊH”.¥Há3¿Hz≈Ô    Hí° HéÚÌHí*wHïF«Hé1MHî8DHÖ®$Hï\BHõ5èHé- Hå–~Hå±ùHçvôHòSQHé„HíFÅHãú=Hå¯Hô£òH£RHötHë¶_HãÊøH†©§HƒÖTHã8µHì≠˛HìtzHâtNH§Hﬂ©=Håˇ'Hå4bHÜå∏HÑCHèPHïZÈHòe2HùùHëZõHåÒ[Hâ,5HêﬁVHçOÏHÆ®HÖUPH•…&H±~ãH§:HèvTHéRHè∫æHë:sHü≠…H£§ìHà≈HHènHÖ”EHäÁ¸HáªíHÜjÁHÉÎ;Hä)ÍHåUHâ»Há`nH§Ù⁄HùåLH£n5HãwHá≈XH´ºH¿  HïümHåÛHè•¥Hî£OHç˛kHóÛÅH†qÑH™®$HÚó”HàMxHïsHçn%HëXmH›ÏäHìz>H§]5Hö¡HîﬁHäˆAHíÄkHÜÔhHÜ†BHãÊèHå¿yH≥ÈıHî‚\H∞û“HäŒ‹HÜUrHz@HàLëHàáØHç–HãªÎHÜΩ¯H´ÒZHçÛHççVHáVîHí'⁄HÇ„PHÖ:õHôÎsHìö&Hâ‹€HèF:HäÆ}Hê9&Hü∂¡Hîä‘HíAvHÇJHÑ?©HâX¢HèrÒHòä`Hâ+Hù•JHñ:HÅ◊{Hí8	HíÙJHÊn]Hç·úHöî‘H†!3Hñ4tHñ´ìHëÍëHñÃHë%ÀH¶´jHé±~Há.(HéÇH§A¥H••˛Hè«Hô*	HêO¨H¢™Hó˝<HÖ€HâÂHÑq+HêîHüôÛHôwoHéæµHâõ™Hè ¬HŒÂHñÍâHäA°Hï≠4Hä†£Hì2ìHäÁãHü>ÿHív˛HçºAHÑƒ˙HôÏÓHù -H£°ôHê‹⁄HïèIH˘â$HçHüHÄπ&Hã[ÉHçæHã˛’HàAH˝rrHàÌìHé≥Húœ’Hñ]gH®/£Hç‚∞Høõ-Hí…ºHùìCHû
+√Há⁄HèX«Iﬁù¢H¿ì1HïπÛHñÎ+H§1,I+N∫HçıQHõX'Hú±èHôp—H≠TGHí≤¬HØ»
+Hì≥ÑHã9oHåµ—HôÍsHêd≥HíÅ”H∞ÇˆHèïyHñ÷ÍHû>ßHêV’HéCEHì2E                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                XTENSION= 'IMAGE   '           / Image extension                                BITPIX  =                  -32 / array data type                                NAXIS   =                    2 / number of array dimensions                     NAXIS1  =                   32                                                  NAXIS2  =                   32                                                  PCOUNT  =                    0 / number of parameters                           GCOUNT  =                    1 / number of groups                               EXTNAME = 'VAR_FLAT'           / extension name                                 EXTVER  =                    1 / extension value                                END                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ¿                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              ¿                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          ¿                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      XTENSION= 'BINTABLE'           / binary table extension                         BITPIX  =                    8 / array data type                                NAXIS   =                    2 / number of array dimensions                     NAXIS1  =               103193 / length of dimension 1                          NAXIS2  =                    1 / length of dimension 2                          PCOUNT  =                    0 / number of group parameters                     GCOUNT  =                    1 / number of groups                               TFIELDS =                    1 / number of table fields                         TTYPE1  = 'ASDF_METADATA'                                                       TFORM1  = '103193B '                                                            EXTNAME = 'ASDF    '           / extension name                                 END                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             #ASDF 1.0.0
+#ASDF_STANDARD 1.6.0
+%YAML 1.1
+%TAG ! tag:stsci.edu:asdf/
+--- !core/asdf-1.1.0
+asdf_library: !core/software-1.0.0 {author: The ASDF Developers, homepage: 'http://github.com/asdf-format/asdf',
+  name: asdf, version: 5.0.0}
+history:
+  extensions:
+  - !core/extension_metadata-1.0.0
+    extension_class: asdf.extension._manifest.ManifestExtension
+    extension_uri: asdf://asdf-format.org/core/extensions/core-1.6.0
+    manifest_software: !core/software-1.0.0 {name: asdf_standard, version: 1.4.0}
+    software: !core/software-1.0.0 {name: asdf, version: 5.0.0}
+  - !core/extension_metadata-1.0.0
+    extension_class: asdf.extension._manifest.ManifestExtension
+    extension_uri: asdf://stsci.edu/jwst_pipeline/extensions/jwst_transforms-1.3.0
+    software: !core/software-1.0.0 {name: stdatamodels, version: 4.1.0}
+  - !core/extension_metadata-1.0.0
+    extension_class: asdf.extension._manifest.ManifestExtension
+    extension_uri: asdf://asdf-format.org/transform/extensions/transform-1.6.0
+    manifest_software: !core/software-1.0.0 {name: asdf_transform_schemas, version: 0.6.0}
+    software: !core/software-1.0.0 {name: asdf-astropy, version: 0.8.0}
+  - !core/extension_metadata-1.0.0
+    extension_class: asdf.extension._manifest.ManifestExtension
+    extension_uri: asdf://astropy.org/astropy/extensions/units-1.0.0
+    software: !core/software-1.0.0 {name: asdf-astropy, version: 0.8.0}
+  - !core/extension_metadata-1.0.0
+    extension_class: asdf.extension._manifest.ManifestExtension
+    extension_uri: asdf://asdf-format.org/astronomy/gwcs/extensions/gwcs-1.4.0
+    manifest_software: !core/software-1.0.0 {name: asdf_wcs_schemas, version: 0.5.0}
+    software: !core/software-1.0.0 {name: gwcs, version: 0.26.0}
+  - !core/extension_metadata-1.0.0
+    extension_class: asdf.extension._manifest.ManifestExtension
+    extension_uri: asdf://asdf-format.org/astronomy/coordinates/extensions/coordinates-1.0.0
+    manifest_software: !core/software-1.0.0 {name: asdf_coordinates_schemas, version: 0.4.0}
+    software: !core/software-1.0.0 {name: asdf-astropy, version: 0.8.0}
+_fits_hash: 0597dc0a5fa3d7dee255baae5c09ef8611bd06b3f3baa7a43a6b3cebd5f73e64
+cal_logs:
+  calwebb_detector1: ['2026-03-03T20:27:56.674 - stpipe.step - INFO - Step Detector1Pipeline
+      running with args (''jw01366003001_02101_00001-seg001_nrs1_uncal.fits'',).',
+    "2026-03-03T20:27:56.695 - stpipe.step - INFO - Step Detector1Pipeline parameters
+      are:\n  pre_hooks: []\n  post_hooks: []\n  output_file: None\n  output_dir:
+      None\n  output_ext: .fits\n  output_use_model: False\n  output_use_index: True\n
+      \ save_results: True\n  skip: False\n  suffix: None\n  search_output_file: True\n
+      \ input_dir: fits\n  save_calibrated_ramp: True\n  steps:\n    group_scale:\n
+      \     pre_hooks: []\n      post_hooks: []\n      output_file: None\n      output_dir:
+      None\n      output_ext: .fits\n      output_use_model: False\n      output_use_index:
+      True\n      save_results: False\n      skip: False\n      suffix: None\n      search_output_file:
+      True\n      input_dir: fits\n    dq_init:\n      pre_hooks: []\n      post_hooks:
+      []\n      output_file: None\n      output_dir: None\n      output_ext: .fits\n
+      \     output_use_model: False\n      output_use_index: True\n      save_results:
+      False\n      skip: False\n      suffix: None\n      search_output_file: True\n
+      \     input_dir: fits\n    emicorr:\n      pre_hooks: []\n      post_hooks:
+      []\n      output_file: None\n      output_dir: None\n      output_ext: .fits\n
+      \     output_use_model: False\n      output_use_index: True\n      save_results:
+      False\n      skip: True\n      suffix: None\n      search_output_file: True\n
+      \     input_dir: fits\n      algorithm: joint\n      nints_to_phase: None\n
+      \     nbins: None\n      scale_reference: True\n      onthefly_corr_freq: None\n
+      \     use_n_cycles: 3\n      fit_ints_separately: False\n      user_supplied_reffile:
+      None\n      save_intermediate_results: False\n    saturation:\n      pre_hooks:
+      []\n      post_hooks: []\n      output_file: None\n      output_dir: None\n
+      \     output_ext: .fits\n      output_use_model: False\n      output_use_index:
+      True\n      save_results: False\n      skip: False\n      suffix: None\n      search_output_file:
+      True\n      input_dir: fits\n      n_pix_grow_sat: 1\n      use_readpatt: True\n
+      \   ipc:\n      pre_hooks: []\n      post_hooks: []\n      output_file: None\n
+      \     output_dir: None\n      output_ext: .fits\n      output_use_model: False\n
+      \     output_use_index: True\n      save_results: False\n      skip: True\n
+      \     suffix: None\n      search_output_file: True\n      input_dir: fits\n
+      \   superbias:\n      pre_hooks: []\n      post_hooks: []\n      output_file:
+      None\n      output_dir: None\n      output_ext: .fits\n      output_use_model:
+      False\n      output_use_index: True\n      save_results: False\n      skip:
+      False\n      suffix: None\n      search_output_file: True\n      input_dir:
+      fits\n    refpix:\n      pre_hooks: []\n      post_hooks: []\n      output_file:
+      None\n      output_dir: None\n      output_ext: .fits\n      output_use_model:
+      False\n      output_use_index: True\n      save_results: False\n      skip:
+      False\n      suffix: None\n      search_output_file: True\n      input_dir:
+      fits\n      odd_even_columns: True\n      use_side_ref_pixels: True\n      side_smoothing_length:
+      11\n      side_gain: 1.0\n      odd_even_rows: True\n      ovr_corr_mitigation_ftr:
+      3.0\n      preserve_irs2_refpix: False\n      irs2_mean_subtraction: False\n
+      \     refpix_algorithm: median\n      sigreject: 4.0\n      gaussmooth: 1.0\n
+      \     halfwidth: 30\n    rscd:\n      pre_hooks: []\n      post_hooks: []\n
+      \     output_file: None\n      output_dir: None\n      output_ext: .fits\n      output_use_model:
+      False\n      output_use_index: True\n      save_results: False\n      skip:
+      True\n      suffix: None\n      search_output_file: True\n      input_dir: fits\n
+      \   firstframe:\n      pre_hooks: []\n      post_hooks: []\n      output_file:
+      None\n      output_dir: None\n      output_ext: .fits\n      output_use_model:
+      False\n      output_use_index: True\n      save_results: False\n      skip:
+      True\n      suffix: None\n      search_output_file: True\n      input_dir: fits\n
+      \     bright_use_group1: True\n    lastframe:\n      pre_hooks: []\n      post_hooks:
+      []\n      output_file: None\n      output_dir: None\n      output_ext: .fits\n
+      \     output_use_model: False\n      output_use_index: True\n      save_results:
+      False\n      skip: True\n      suffix: None\n      search_output_file: True\n
+      \     input_dir: fits\n    linearity:\n      pre_hooks: []\n      post_hooks:
+      []\n      output_file: None\n      output_dir: None\n      output_ext: .fits\n
+      \     output_use_model: False\n      output_use_index: True\n      save_results:
+      False\n      skip: False\n      suffix: None\n      search_output_file: True\n
+      \     input_dir: fits\n    dark_current:\n      pre_hooks: []\n      post_hooks:
+      []\n      output_file: None\n      output_dir: None\n      output_ext: .fits\n
+      \     output_use_model: False\n      output_use_index: True\n      save_results:
+      False\n      skip: False\n      suffix: None\n      search_output_file: True\n
+      \     input_dir: fits\n      dark_output: None\n      average_dark_current:
+      None\n    reset:\n      pre_hooks: []\n      post_hooks: []\n      output_file:
+      None\n      output_dir: None\n      output_ext: .fits\n      output_use_model:
+      False\n      output_use_index: True\n      save_results: False\n      skip:
+      False\n      suffix: None\n      search_output_file: True\n      input_dir:
+      fits\n    persistence:\n      pre_hooks: []\n      post_hooks: []\n      output_file:
+      None\n      output_dir: None\n      output_ext: .fits\n      output_use_model:
+      False\n      output_use_index: True\n      save_results: False\n      skip:
+      True\n      suffix: None\n      search_output_file: True\n      input_dir: fits\n
+      \     input_trapsfilled: ''\n      flag_pers_cutoff: 40.0\n      save_persistence:
+      False\n      save_trapsfilled: True\n      modify_input: False\n    charge_migration:\n
+      \     pre_hooks: []\n      post_hooks: []\n      output_file: None\n      output_dir:
+      None\n      output_ext: .fits\n      output_use_model: False\n      output_use_index:
+      True\n      save_results: False\n      skip: True\n      suffix: None\n      search_output_file:
+      True\n      input_dir: fits\n      signal_threshold: 25000.0\n    jump:\n      pre_hooks:
+      []\n      post_hooks: []\n      output_file: None\n      output_dir: None\n
+      \     output_ext: .fits\n      output_use_model: False\n      output_use_index:
+      True\n      save_results: False\n      skip: False\n      suffix: None\n      search_output_file:
+      True\n      input_dir: fits\n      rejection_threshold: 4.0\n      three_group_rejection_threshold:
+      6.0\n      four_group_rejection_threshold: 5.0\n      maximum_cores: '1'\n      flag_4_neighbors:
+      True\n      max_jump_to_flag_neighbors: 1000\n      min_jump_to_flag_neighbors:
+      30\n      after_jump_flag_dn1: 0\n      after_jump_flag_time1: 0\n      after_jump_flag_dn2:
+      0\n      after_jump_flag_time2: 0\n      expand_large_events: True\n      min_sat_area:
+      1\n      min_jump_area: 5\n      expand_factor: 2\n      use_ellipses: False\n
+      \     sat_required_snowball: True\n      min_sat_radius_extend: 2.5\n      sat_expand:
+      2\n      edge_size: 25\n      mask_snowball_core_next_int: True\n      snowball_time_masked_next_int:
+      4000\n      find_showers: False\n      max_shower_amplitude: 4.0\n      extend_snr_threshold:
+      0.0\n      extend_min_area: 0\n      extend_inner_radius: 0\n      extend_outer_radius:
+      0.0\n      extend_ellipse_expand_ratio: 0.0\n      time_masked_after_shower:
+      0\n      min_diffs_single_pass: 10\n      max_extended_radius: 200\n      minimum_groups:
+      3\n      minimum_sigclip_groups: 100\n      only_use_ints: True\n    clean_flicker_noise:\n
+      \     pre_hooks: []\n      post_hooks: []\n      output_file: None\n      output_dir:
+      None\n      output_ext: .fits\n      output_use_model: False\n      output_use_index:
+      True\n      save_results: False\n      skip: True\n      suffix: None\n      search_output_file:
+      True\n      input_dir: fits\n      autoparam: False\n      fit_method: median\n
+      \     fit_by_channel: False\n      background_method: median\n      background_box_size:
+      None\n      mask_science_regions: False\n      apply_flat_field: False\n      n_sigma:
+      2.0\n      fit_histogram: False\n      single_mask: True\n      user_mask: None\n
+      \     save_mask: False\n      save_background: False\n      save_noise: False\n
+      \   ramp_fit:\n      pre_hooks: []\n      post_hooks: []\n      output_file:
+      None\n      output_dir: None\n      output_ext: .fits\n      output_use_model:
+      False\n      output_use_index: True\n      save_results: False\n      skip:
+      False\n      suffix: None\n      search_output_file: True\n      input_dir:
+      fits\n      algorithm: OLS_C\n      int_name: ''\n      save_opt: False\n      opt_name:
+      ''\n      suppress_one_group: True\n      firstgroup: None\n      lastgroup:
+      None\n      maximum_cores: '1'\n    gain_scale:\n      pre_hooks: []\n      post_hooks:
+      []\n      output_file: None\n      output_dir: None\n      output_ext: .fits\n
+      \     output_use_model: False\n      output_use_index: True\n      save_results:
+      False\n      skip: False\n      suffix: None\n      search_output_file: True\n
+      \     input_dir: fits", '2026-03-03T20:27:56.723 - stpipe.pipeline - INFO -
+      Prefetching reference files for dataset: ''jw01366003001_02101_00001-seg001_nrs1_uncal.fits''
+      reftypes = [''dark'', ''gain'', ''linearity'', ''mask'', ''readnoise'', ''refpix'',
+      ''reset'', ''saturation'', ''sirskernel'', ''superbias'']', '2026-03-03T20:27:56.739
+      - stpipe.pipeline - INFO - Prefetch for DARK reference file is ''jwst_nirspec_dark_0377.fits''.',
+    '2026-03-03T20:27:56.740 - stpipe.pipeline - INFO - Prefetch for GAIN reference
+      file is ''jwst_nirspec_gain_0025.fits''.', '2026-03-03T20:27:56.740 - stpipe.pipeline
+      - INFO - Prefetch for LINEARITY reference file is ''jwst_nirspec_linearity_0024.fits''.',
+    '2026-03-03T20:27:56.741 - stpipe.pipeline - INFO - Prefetch for MASK reference
+      file is ''jwst_nirspec_mask_0051.fits''.', '2026-03-03T20:27:56.742 - stpipe.pipeline
+      - INFO - Prefetch for READNOISE reference file is ''jwst_nirspec_readnoise_0043.fits''.',
+    '2026-03-03T20:27:56.742 - stpipe.pipeline - INFO - Prefetch for REFPIX reference
+      file is ''N/A''.', '2026-03-03T20:27:56.742 - stpipe.pipeline - INFO - Prefetch
+      for RESET reference file is ''N/A''.', '2026-03-03T20:27:56.743 - stpipe.pipeline
+      - INFO - Prefetch for SATURATION reference file is ''jwst_nirspec_saturation_0028.fits''.',
+    '2026-03-03T20:27:56.743 - stpipe.pipeline - INFO - Prefetch for SIRSKERNEL reference
+      file is ''jwst_nirspec_sirskernel_0001.asdf''.', '2026-03-03T20:27:56.744 -
+      stpipe.pipeline - INFO - Prefetch for SUPERBIAS reference file is ''jwst_nirspec_superbias_0333.fits''.',
+    '2026-03-03T20:27:56.745 - jwst.pipeline.calwebb_detector1 - INFO - Starting calwebb_detector1
+      ...', '2026-03-03T20:27:56.960 - stpipe.step - INFO - Step group_scale running
+      with args (<RampModel(1, 3, 32, 32) from jw01366003001_02101_00001-seg001_nrs1_uncal.fits>,).',
+    '2026-03-03T20:27:56.977 - jwst.group_scale.group_scale_step - INFO - NFRAMES
+      and FRMDIVSR are equal; correction not needed', '2026-03-03T20:27:56.977 - jwst.group_scale.group_scale_step
+      - INFO - Step will be skipped', '2026-03-03T20:27:56.978 - stpipe.step - INFO
+      - Step group_scale done', '2026-03-03T20:27:57.081 - stpipe.step - INFO - Step
+      dq_init running with args (<RampModel(1, 3, 32, 32) from jw01366003001_02101_00001-seg001_nrs1_uncal.fits>,).',
+    '2026-03-03T20:27:57.094 - jwst.dq_init.dq_init_step - INFO - Using MASK reference
+      file jwst_nirspec_mask_0051.fits', '2026-03-03T20:27:57.301 - jwst.dq_init.dq_initialization
+      - INFO - Extracting mask subarray to match science data', '2026-03-03T20:27:57.312
+      - stpipe.step - INFO - Step dq_init done', '2026-03-03T20:27:57.427 - stpipe.step
+      - INFO - Step saturation running with args (<RampModel(1, 3, 32, 32) from jw01366003001_02101_00001-seg001_nrs1_uncal.fits>,).',
+    '2026-03-03T20:27:57.455 - jwst.saturation.saturation_step - INFO - Using SATURATION
+      reference file jwst_nirspec_saturation_0028.fits', '2026-03-03T20:27:57.456
+      - jwst.saturation.saturation_step - INFO - Using SUPERBIAS reference file jwst_nirspec_superbias_0333.fits',
+    '2026-03-03T20:27:57.557 - jwst.saturation.saturation - INFO - Extracting reference
+      file subarray to match science data', '2026-03-03T20:27:57.563 - jwst.saturation.saturation
+      - INFO - Using read_pattern with nframes 1', '2026-03-03T20:27:57.565 - stcal.saturation.saturation
+      - INFO - Detected 0 saturated pixels', '2026-03-03T20:27:57.565 - stcal.saturation.saturation
+      - INFO - Detected 0 A/D floor pixels', '2026-03-03T20:27:57.569 - stpipe.step
+      - INFO - Step saturation done', '2026-03-03T20:27:57.680 - stpipe.step - INFO
+      - Step ipc running with args (<RampModel(1, 3, 32, 32) from jw01366003001_02101_00001-seg001_nrs1_uncal.fits>,).',
+    '2026-03-03T20:27:57.681 - stpipe.step - INFO - Step skipped.', '2026-03-03T20:27:57.797
+      - stpipe.step - INFO - Step superbias running with args (<RampModel(1, 3, 32,
+      32) from jw01366003001_02101_00001-seg001_nrs1_uncal.fits>,).', '2026-03-03T20:27:57.823
+      - jwst.superbias.superbias_step - INFO - Using SUPERBIAS reference file jwst_nirspec_superbias_0333.fits',
+    '2026-03-03T20:27:57.847 - stpipe.step - INFO - Step superbias done', '2026-03-03T20:27:57.960
+      - stpipe.step - INFO - Step refpix running with args (<RampModel(1, 3, 32, 32)
+      from jw01366003001_02101_00001-seg001_nrs1_uncal.fits>,).', '2026-03-03T20:27:57.980
+      - jwst.refpix.reference_pixels - INFO - Subarray SUB32 has no reference pixels:
+      assigning top and bottom four rows as reference pixels.', '2026-03-03T20:27:57.981
+      - jwst.refpix.reference_pixels - INFO - NIR subarray data', '2026-03-03T20:27:58.028
+      - jwst.refpix.reference_pixels - INFO - Subarray SUB32 has no reference pixels:
+      assigning top and bottom four rows as reference pixels.', '2026-03-03T20:27:58.029
+      - jwst.refpix.reference_pixels - INFO - Single readout amplifier used', '2026-03-03T20:27:58.029
+      - jwst.refpix.reference_pixels - INFO - The following parameter is valid for
+      this mode:', '2026-03-03T20:27:58.029 - jwst.refpix.reference_pixels - INFO
+      - odd_even_columns = True', '2026-03-03T20:27:58.029 - jwst.refpix.reference_pixels
+      - INFO - The following parameters are not applicable and are ignored:', '2026-03-03T20:27:58.030
+      - jwst.refpix.reference_pixels - INFO - use_side_ref_pixels = True', '2026-03-03T20:27:58.030
+      - jwst.refpix.reference_pixels - INFO - side_smoothing_length = 11', '2026-03-03T20:27:58.030
+      - jwst.refpix.reference_pixels - INFO - side_gain = 1.0', '2026-03-03T20:27:58.030
+      - jwst.refpix.reference_pixels - INFO - odd_even_rows = False', '2026-03-03T20:27:58.083
+      - stpipe.step - INFO - Step refpix done', '2026-03-03T20:27:58.194 - stpipe.step
+      - INFO - Step linearity running with args (<RampModel(1, 3, 32, 32) from jw01366003001_02101_00001-seg001_nrs1_uncal.fits>,).',
+    '2026-03-03T20:27:58.222 - jwst.linearity.linearity_step - INFO - Using Linearity
+      reference file jwst_nirspec_linearity_0024.fits', '2026-03-03T20:27:58.335 -
+      stdatamodels.dynamicdq - WARNING - Keyword BAD_LIN_CORR does not correspond
+      to an existing DQ mnemonic, so will be ignored', '2026-03-03T20:27:58.346 -
+      stpipe.step - INFO - Step linearity done', '2026-03-03T20:27:58.454 - stpipe.step
+      - INFO - Step dark_current running with args (<RampModel(1, 3, 32, 32) from
+      jw01366003001_02101_00001-seg001_nrs1_uncal.fits>,).', '2026-03-03T20:27:58.467
+      - jwst.dark_current.dark_current_step - INFO - Using DARK reference file jwst_nirspec_dark_0377.fits',
+    '2026-03-03T20:27:58.517 - stcal.dark_current.dark_sub - INFO - Science data nints=1,
+      ngroups=3, nframes=1, groupgap=0', '2026-03-03T20:27:58.517 - stcal.dark_current.dark_sub
+      - INFO - Dark data nints=1, ngroups=15, nframes=1, groupgap=0', '2026-03-03T20:27:58.517
+      - stcal.dark_current.dark_sub - DEBUG - subtract_dark: nints=1, ngroups=3, size=32,32',
+    '2026-03-03T20:27:58.520 - stpipe.step - INFO - Step dark_current done', '2026-03-03T20:27:58.625
+      - stpipe.step - INFO - Step charge_migration running with args (<RampModel(1,
+      3, 32, 32) from jw01366003001_02101_00001-seg001_nrs1_uncal.fits>,).', '2026-03-03T20:27:58.625
+      - stpipe.step - INFO - Step skipped.', '2026-03-03T20:27:58.734 - stpipe.step
+      - INFO - Step jump running with args (<RampModel(1, 3, 32, 32) from jw01366003001_02101_00001-seg001_nrs1_uncal.fits>,).',
+    '2026-03-03T20:27:58.750 - jwst.jump.jump_step - INFO - CR rejection threshold
+      = 4 sigma', '2026-03-03T20:27:58.751 - jwst.jump.jump_step - INFO - Maximum
+      cores to use = 1', '2026-03-03T20:27:58.759 - jwst.jump.jump_step - INFO - Using
+      GAIN reference file: jwst_nirspec_gain_0025.fits', '2026-03-03T20:27:58.763
+      - jwst.jump.jump_step - INFO - Using READNOISE reference file: jwst_nirspec_readnoise_0043.fits',
+    '2026-03-03T20:27:58.839 - jwst.jump.jump_step - INFO - Extracting gain subarray
+      to match science data', '2026-03-03T20:27:58.845 - jwst.jump.jump_step - INFO
+      - Extracting readnoise subarray to match science data', '2026-03-03T20:27:58.851
+      - stcal.jump.jump - INFO - Executing two-point difference method', '2026-03-03T20:27:58.861
+      - stcal.jump.jump - INFO - Flagging Snowballs', '2026-03-03T20:27:58.862 - stcal.jump.jump
+      - INFO - Total snowballs = 0', '2026-03-03T20:27:58.862 - stcal.jump.jump -
+      INFO - Total elapsed time = 0.0112178 sec', '2026-03-03T20:27:58.864 - jwst.jump.jump_step
+      - INFO - The execution time in seconds: 0.123012', '2026-03-03T20:27:58.866
+      - stpipe.step - INFO - Step jump done', '2026-03-03T20:27:58.975 - stpipe.step
+      - INFO - Step clean_flicker_noise running with args (<RampModel(1, 3, 32, 32)
+      from jw01366003001_02101_00001-seg001_nrs1_uncal.fits>,).', '2026-03-03T20:27:58.976
+      - stpipe.step - INFO - Step skipped.', '2026-03-03T20:27:59.063 - stpipe.step
+      - INFO - Saved model in jw01366003001_02101_00001-seg001_nrs1_ramp.fits', '2026-03-03T20:27:59.172
+      - stpipe.step - INFO - Step ramp_fit running with args (<RampModel(1, 3, 32,
+      32) from jw01366003001_02101_00001-seg001_nrs1_ramp.fits>,).', '2026-03-03T20:27:59.205
+      - jwst.ramp_fitting.ramp_fit_step - INFO - Using READNOISE reference file: jwst_nirspec_readnoise_0043.fits',
+    '2026-03-03T20:27:59.206 - jwst.ramp_fitting.ramp_fit_step - INFO - Using GAIN
+      reference file: jwst_nirspec_gain_0025.fits', '2026-03-03T20:27:59.236 - jwst.ramp_fitting.ramp_fit_step
+      - INFO - Extracting gain subarray to match science data', '2026-03-03T20:27:59.242
+      - jwst.ramp_fitting.ramp_fit_step - INFO - Extracting readnoise subarray to
+      match science data', '2026-03-03T20:27:59.247 - jwst.ramp_fitting.ramp_fit_step
+      - INFO - Using algorithm = OLS_C', '2026-03-03T20:27:59.247 - jwst.ramp_fitting.ramp_fit_step
+      - INFO - Using weighting = optimal', '2026-03-03T20:27:59.248 - stcal.ramp_fitting.ols_fit
+      - INFO - Number of multiprocessing slices: 1', '2026-03-03T20:27:59.248 - stcal.ramp_fitting.ols_fit
+      - DEBUG - Running ols_slope_fitter', '2026-03-03T20:27:59.249 - stcal.ramp_fitting.ols_fit
+      - INFO - Ramp Fitting C Time: 0.0005958080291748047', '2026-03-03T20:27:59.300
+      - stpipe.step - INFO - Step ramp_fit done', '2026-03-03T20:27:59.413 - stpipe.step
+      - INFO - Step gain_scale running with args (<ImageModel(32, 32) from jw01366003001_02101_00001-seg001_nrs1_ramp.fits>,).',
+    '2026-03-03T20:27:59.428 - jwst.gain_scale.gain_scale - INFO - Rescaling by 1.429',
+    '2026-03-03T20:27:59.431 - stpipe.step - INFO - Step gain_scale done', '2026-03-03T20:27:59.540
+      - stpipe.step - INFO - Step gain_scale running with args (<CubeModel(1, 32,
+      32) from jw01366003001_02101_00001-seg001_nrs1_ramp.fits>,).', '2026-03-03T20:27:59.558
+      - jwst.gain_scale.gain_scale - INFO - Rescaling by 1.429', '2026-03-03T20:27:59.561
+      - stpipe.step - INFO - Step gain_scale done', '2026-03-03T20:27:59.633 - stpipe.step
+      - INFO - Saved model in jw01366003001_02101_00001-seg001_nrs1_rateints.fits',
+    '2026-03-03T20:27:59.634 - jwst.pipeline.calwebb_detector1 - INFO - ... ending
+      calwebb_detector1', '2026-03-03T20:27:59.634 - jwst.stpipe.core - INFO - Results
+      used CRDS context: jwst_1464.pmap']
+  calwebb_image2: ['2026-03-03T21:02:22.943 - stpipe.step - INFO - Step Image2Pipeline
+      running with args (''jw01366-o003_20251218t180338_image2_00002_asn.json'',).',
+    "2026-03-03T21:02:22.951 - stpipe.step - INFO - Step Image2Pipeline parameters
+      are:\n  pre_hooks: []\n  post_hooks: []\n  output_file: None\n  output_dir:
+      None\n  output_ext: .fits\n  output_use_model: False\n  output_use_index: True\n
+      \ save_results: True\n  skip: False\n  suffix: None\n  search_output_file: True\n
+      \ input_dir: level2\n  save_bsub: False\n  steps:\n    bkg_subtract:\n      pre_hooks:
+      []\n      post_hooks: []\n      output_file: None\n      output_dir: None\n
+      \     output_ext: .fits\n      output_use_model: False\n      output_use_index:
+      True\n      save_results: False\n      skip: True\n      suffix: None\n      search_output_file:
+      True\n      input_dir: level2\n      bkg_list: None\n      save_combined_background:
+      False\n      sigma: 3.0\n      maxiters: None\n      soss_source_percentile:
+      35.0\n      soss_bkg_percentile: None\n      wfss_mmag_extract: None\n      wfss_maxiter:
+      5\n      wfss_rms_stop: 0.0\n      wfss_outlier_percent: 1.0\n    assign_wcs:\n
+      \     pre_hooks: []\n      post_hooks: []\n      output_file: None\n      output_dir:
+      None\n      output_ext: .fits\n      output_use_model: False\n      output_use_index:
+      True\n      save_results: False\n      skip: False\n      suffix: None\n      search_output_file:
+      True\n      input_dir: level2\n      sip_approx: True\n      sip_max_pix_error:
+      0.01\n      sip_degree: None\n      sip_max_inv_pix_error: 0.01\n      sip_inv_degree:
+      None\n      sip_npoints: 12\n      slit_y_low: -0.55\n      slit_y_high: 0.55\n
+      \     nrs_ifu_slice_wcs: False\n    flat_field:\n      pre_hooks: []\n      post_hooks:
+      []\n      output_file: None\n      output_dir: None\n      output_ext: .fits\n
+      \     output_use_model: False\n      output_use_index: True\n      save_results:
+      False\n      skip: False\n      suffix: None\n      search_output_file: True\n
+      \     input_dir: level2\n      save_interpolated_flat: False\n      user_supplied_flat:
+      None\n      inverse: False\n    photom:\n      pre_hooks: []\n      post_hooks:
+      []\n      output_file: None\n      output_dir: None\n      output_ext: .fits\n
+      \     output_use_model: False\n      output_use_index: True\n      save_results:
+      False\n      skip: False\n      suffix: None\n      search_output_file: True\n
+      \     input_dir: level2\n      inverse: False\n      source_type: None\n      apply_time_correction:
+      True\n    resample:\n      pre_hooks: []\n      post_hooks: []\n      output_file:
+      None\n      output_dir: None\n      output_ext: .fits\n      output_use_model:
+      False\n      output_use_index: True\n      save_results: False\n      skip:
+      True\n      suffix: None\n      search_output_file: True\n      input_dir: level2\n
+      \     pixfrac: 1.0\n      kernel: square\n      fillval: NAN\n      weight_type:
+      ivm\n      output_shape: None\n      crpix: None\n      crval: None\n      rotation:
+      None\n      pixel_scale_ratio: 1.0\n      pixel_scale: None\n      output_wcs:
+      ''\n      single: False\n      blendheaders: True\n      in_memory: True\n      enable_ctx:
+      True\n      enable_err: True\n      report_var: True", '2026-03-03T21:02:23.003
+      - stpipe.pipeline - INFO - Prefetching reference files for dataset: ''jw01366-o003_20251218t180338_image2_00002_asn.json''
+      reftypes = [''area'', ''camera'', ''collimator'', ''dflat'', ''disperser'',
+      ''distortion'', ''fflat'', ''filteroffset'', ''flat'', ''fore'', ''fpa'', ''ifufore'',
+      ''ifupost'', ''ifuslicer'', ''msa'', ''ote'', ''photom'', ''regions'', ''sflat'',
+      ''specwcs'', ''wavelengthrange'']', '2026-03-03T21:02:23.013 - stpipe.pipeline
+      - INFO - Prefetch for AREA reference file is ''N/A''.', '2026-03-03T21:02:23.014
+      - stpipe.pipeline - INFO - Prefetch for CAMERA reference file is ''jwst_nirspec_camera_0007.asdf''.',
+    '2026-03-03T21:02:23.014 - stpipe.pipeline - INFO - Prefetch for COLLIMATOR reference
+      file is ''jwst_nirspec_collimator_0007.asdf''.', '2026-03-03T21:02:23.015 -
+      stpipe.pipeline - INFO - Prefetch for DFLAT reference file is ''N/A''.', '2026-03-03T21:02:23.015
+      - stpipe.pipeline - INFO - Prefetch for DISPERSER reference file is ''jwst_nirspec_disperser_0059.asdf''.',
+    '2026-03-03T21:02:23.016 - stpipe.pipeline - INFO - Prefetch for DISTORTION reference
+      file is ''N/A''.', '2026-03-03T21:02:23.016 - stpipe.pipeline - INFO - Prefetch
+      for FFLAT reference file is ''N/A''.', '2026-03-03T21:02:23.016 - stpipe.pipeline
+      - INFO - Prefetch for FILTEROFFSET reference file is ''N/A''.', '2026-03-03T21:02:23.016
+      - stpipe.pipeline - INFO - Prefetch for FLAT reference file is ''jwst_nirspec_flat_0064.fits''.',
+    '2026-03-03T21:02:23.017 - stpipe.pipeline - INFO - Prefetch for FORE reference
+      file is ''jwst_nirspec_fore_0044.asdf''.', '2026-03-03T21:02:23.017 - stpipe.pipeline
+      - INFO - Prefetch for FPA reference file is ''jwst_nirspec_fpa_0008.asdf''.',
+    '2026-03-03T21:02:23.018 - stpipe.pipeline - INFO - Prefetch for IFUFORE reference
+      file is ''N/A''.', '2026-03-03T21:02:23.018 - stpipe.pipeline - INFO - Prefetch
+      for IFUPOST reference file is ''N/A''.', '2026-03-03T21:02:23.018 - stpipe.pipeline
+      - INFO - Prefetch for IFUSLICER reference file is ''N/A''.', '2026-03-03T21:02:23.018
+      - stpipe.pipeline - INFO - Prefetch for MSA reference file is ''jwst_nirspec_msa_0008.asdf''.',
+    '2026-03-03T21:02:23.019 - stpipe.pipeline - INFO - Prefetch for OTE reference
+      file is ''jwst_nirspec_ote_0010.asdf''.', '2026-03-03T21:02:23.019 - stpipe.pipeline
+      - INFO - Prefetch for PHOTOM reference file is ''N/A''.', '2026-03-03T21:02:23.020
+      - stpipe.pipeline - INFO - Prefetch for REGIONS reference file is ''N/A''.',
+    '2026-03-03T21:02:23.020 - stpipe.pipeline - INFO - Prefetch for SFLAT reference
+      file is ''N/A''.', '2026-03-03T21:02:23.020 - stpipe.pipeline - INFO - Prefetch
+      for SPECWCS reference file is ''N/A''.', '2026-03-03T21:02:23.020 - stpipe.pipeline
+      - INFO - Prefetch for WAVELENGTHRANGE reference file is ''jwst_nirspec_wavelengthrange_0006.asdf''.',
+    '2026-03-03T21:02:23.021 - jwst.pipeline.calwebb_image2 - INFO - Starting calwebb_image2
+      ...', '2026-03-03T21:02:23.029 - jwst.pipeline.calwebb_image2 - INFO - Processing
+      product jw01366003001_02101_00001-seg001_nrs1', '2026-03-03T21:02:23.029 - jwst.pipeline.calwebb_image2
+      - INFO - Working on input jw01366003001_02101_00001-seg001_nrs1_rate.fits ...',
+    '2026-03-03T21:02:23.258 - stpipe.step - INFO - Step assign_wcs running with args
+      (<ImageModel(32, 32) from jw01366003001_02101_00001-seg001_nrs1_image2pipeline.fits>,).',
+    '2026-03-03T21:02:23.333 - jwst.lib.dispaxis - WARNING - Error in get_dispersion_direction:  None
+      not in `second_pass`', '2026-03-03T21:02:23.333 - jwst.lib.dispaxis - WARNING
+      - Dispersion direction could not be determined.', '2026-03-03T21:02:23.367 -
+      jwst.assign_wcs.nirspec - INFO - gwa_ytilt is 0.195543036 deg', '2026-03-03T21:02:23.367
+      - jwst.assign_wcs.nirspec - INFO - gwa_xtilt is 0.340215683 deg', '2026-03-03T21:02:23.368
+      - jwst.assign_wcs.nirspec - INFO - theta_y correction: -2.8869493210726835e-05
+      deg', '2026-03-03T21:02:23.368 - jwst.assign_wcs.nirspec - INFO - theta_x correction:
+      -6.315935428978668e-17 deg', '2026-03-03T21:02:23.589 - jwst.assign_wcs.nirspec
+      - INFO - Created a NIRSPEC nrs_wata pipeline with references {''distortion'':
+      None, ''filteroffset'': None, ''specwcs'': None, ''regions'': None, ''wavelengthrange'':
+      ''jwst_nirspec_wavelengthrange_0006.asdf'', ''camera'': ''jwst_nirspec_camera_0007.asdf'',
+      ''collimator'': ''jwst_nirspec_collimator_0007.asdf'', ''disperser'': ''jwst_nirspec_disperser_0059.asdf'',
+      ''fore'': ''jwst_nirspec_fore_0044.asdf'', ''fpa'': ''jwst_nirspec_fpa_0008.asdf'',
+      ''msa'': ''jwst_nirspec_msa_0008.asdf'', ''ote'': ''jwst_nirspec_ote_0010.asdf'',
+      ''ifupost'': None, ''ifufore'': None, ''ifuslicer'': None}', '2026-03-03T21:02:23.692
+      - stcal.alignment.util - INFO - Update S_REGION to POLYGON ICRS  217.326889916
+      -3.443825082 217.326023055 -3.444180766 217.326381136 -3.445022929 217.327247843
+      -3.444666942', '2026-03-03T21:02:23.693 - jwst.assign_wcs.assign_wcs - INFO
+      - assign_wcs updated S_REGION to POLYGON ICRS  217.326889916 -3.443825082 217.326023055
+      -3.444180766 217.326381136 -3.445022929 217.327247843 -3.444666942', '2026-03-03T21:02:23.693
+      - jwst.assign_wcs.assign_wcs - INFO - COMPLETED assign_wcs', '2026-03-03T21:02:23.759
+      - stpipe.step - INFO - Step assign_wcs done', '2026-03-03T21:02:23.969 - stpipe.step
+      - INFO - Step flat_field running with args (<ImageModel(32, 32) from jw01366003001_02101_00001-seg001_nrs1_image2pipeline.fits>,).',
+    '2026-03-03T21:02:24.656 - jwst.flatfield.flat_field_step - INFO - Using FLAT
+      reference file: jwst_nirspec_flat_0064.fits', '2026-03-03T21:02:24.656 - jwst.flatfield.flat_field_step
+      - INFO - No reference found for type FFLAT', '2026-03-03T21:02:24.656 - jwst.flatfield.flat_field_step
+      - INFO - No reference found for type SFLAT', '2026-03-03T21:02:24.656 - jwst.flatfield.flat_field_step
+      - INFO - No reference found for type DFLAT', '2026-03-03T21:02:24.733 - jwst.flatfield.flat_field
+      - INFO - Extracting matching subarray from flat', '2026-03-03T21:02:24.746 -
+      stpipe.step - INFO - Step flat_field done', '2026-03-03T21:02:24.980 - stpipe.step
+      - INFO - Step photom running with args (<ImageModel(32, 32) from jw01366003001_02101_00001-seg001_nrs1_image2pipeline.fits>,).',
+    '2026-03-03T21:02:25.000 - jwst.photom.photom_step - INFO - Using photom reference
+      file: N/A', '2026-03-03T21:02:25.001 - jwst.photom.photom_step - INFO - Using
+      area reference file: N/A', '2026-03-03T21:02:25.001 - jwst.photom.photom_step
+      - WARNING - No PHOTOM reference file found', '2026-03-03T21:02:25.001 - jwst.photom.photom_step
+      - WARNING - Photom step will be skipped', '2026-03-03T21:02:25.082 - stpipe.step
+      - INFO - Step photom done', '2026-03-03T21:02:25.083 - jwst.pipeline.calwebb_image2
+      - INFO - Finished processing product jw01366003001_02101_00001-seg001_nrs1',
+    '2026-03-03T21:02:25.083 - jwst.pipeline.calwebb_image2 - INFO - ... ending calwebb_image2',
+    '2026-03-03T21:02:25.083 - jwst.stpipe.core - INFO - Results used CRDS context:
+      jwst_1464.pmap']
+data: !core/ndarray-1.1.0
+  source: fits:SCI,1
+  datatype: float32
+  byteorder: big
+  shape: [32, 32]
+dq: !core/ndarray-1.1.0
+  source: fits:DQ,1
+  datatype: uint32
+  byteorder: big
+  shape: [32, 32]
+err: !core/ndarray-1.1.0
+  source: fits:ERR,1
+  datatype: float32
+  byteorder: big
+  shape: [32, 32]
+meta:
+  aperture: {name: NRS_S1600A1_SLIT, position_angle: 247.52685151425132, pps_name: NRS_S1600A1_SLIT}
+  asn: {pool_name: jw01366_20251218t180338_pool.csv, table_name: jw01366-o003_20251218t180338_image2_00002_asn.json}
+  bunit_data: DN/s
+  bunit_err: DN/s
+  cal_step: {assign_wcs: COMPLETE, charge_migration: SKIPPED, clean_flicker_noise: SKIPPED,
+    dark_sub: COMPLETE, dq_init: COMPLETE, flat_field: COMPLETE, gain_scale: COMPLETE,
+    group_scale: SKIPPED, ipc: SKIPPED, jump: COMPLETE, linearity: COMPLETE, photom: SKIPPED,
+    ramp_fit: COMPLETE, refpix: COMPLETE, saturation: COMPLETE, superbias: COMPLETE}
+  calibration_software_revision: RELEASE
+  calibration_software_version: 1.20.2
+  compress: false
+  coordinates: {reference_frame: ICRS}
+  data_processing_software_version: 2025_4a
+  date: '2026-03-03T21:02:25.087'
+  dither: {position_number: 0, total_points: 1, x_offset: 6.03933060849859e-13, y_offset: -6.0457443092806e-13}
+  ephemeris: {reference_frame: EME2000, spatial_x_bary: 91432233.15885499, spatial_x_geo: 543883951.5359756,
+    spatial_y_bary: -111795372.5374285, spatial_y_geo: -1291914680.5669124, spatial_z_bary: -48851725.15440807,
+    spatial_z_geo: -980661277.5527195, time: 59790.90101487269, type: Definitive,
+    velocity_x_bary: 23.272172427678754, velocity_x_geo: 88.03731983349158, velocity_y_bary: 16.490742866232676,
+    velocity_y_geo: -0.990697404781469, velocity_z_bary: 7.25207254677558, velocity_z_geo: 102.68510052429568}
+  exposure: {clock_adjust_rate: 0.0, count: 1, data_problem: false, datamode: 50,
+    drop_frames1: 0, drop_frames3: 0, duration: 0.08, effective_exposure_time: 0.045,
+    elapsed_exposure_time: 0.08, end_time: 59790.90101533565, end_time_mjd: 59790.90101533565,
+    end_time_tdb: 59790.90173986177, exposure_time: 0.045, extended_emission_events: 0.0,
+    frame_divisor: 1, frame_time: 0.01496, gain_factor: 1.429, group_time: 0.015,
+    groupgap: 0, integration_end: 1, integration_start: 1, integration_time: 0.045,
+    measurement_time: 0.03, mid_time: 59790.90101487269, mid_time_mjd: 59790.90101487269,
+    mid_time_tdb: 59790.90173939886, nframes: 1, ngroups: 3, nints: 1, noutputs: 1,
+    nresets_at_start: 1, nresets_between_ints: 1, nsamples: 1, osf_file: 2022211T220758895_003_osf.xml,
+    primary_cosmic_rays: 195.3125, prime_parallel: PRIME, readpatt: NRSRAPID, sample_time: 10.0,
+    sca_num: 491, segment_number: 1, segment_total: 1, start_time: 59790.90101440972,
+    start_time_mjd: 59790.90101440972, start_time_tdb: 59790.901738935936, type: NRS_WATA,
+    zero_frame: false}
+  filename: jw01366003001_02101_00001-seg001_nrs1_cal.fits
+  guide_star_catalog_version: GSC31
+  guidestar: {gs_dec: -3.413562419132499, gs_id: S6RH006730, gs_mag: 16.31559371948242,
+    gs_order: 1, gs_pcs_mode: FINEGUIDE, gs_ra: 217.2880521846924, gs_start_time: '2022-07-30
+      21:30:32.3650000', gs_stop_time: '2022-07-30 21:34:34.0290000', gs_udec: 0.158152059,
+    gs_umag: 0.07602140307426453, gs_ura: 0.20848161, gs_v3_pa_science: 108.6764426833655,
+    visit_end_time: '2022-07-31 06:21:29.9140000'}
+  hga_move: false
+  instrument: {detector: NRS1, filter: F110W, focus_position: 3, grating: MIRROR,
+    gwa_pxav: 170.40236, gwa_pyav: 97.94132959999999, gwa_tilt: 36.0029945, gwa_xp_v: 170.4824148,
+    gwa_xtilt: 0.340215683, gwa_yp_v: 97.9756388, gwa_ytilt: 0.195543036, lamp_mode: BRIGHTOBJ,
+    lamp_state: NONE, msa_state: PRIMARYPARK_ALLCLOSED, name: NIRSPEC}
+  model_type: ImageModel
+  nwfsest: 59792.63712438657
+  observation: {activity_id: '01', bkgdtarg: false, date: '2022-07-30', date_beg: '2022-07-30T21:37:27.645',
+    date_end: '2022-07-30T21:37:27.725', exposure_number: '1', obs_id: V01366003001P0000000002101,
+    observation_folder: Transmission - WASP-39b, observation_label: NIRSpec G395H,
+    observation_number: '003', program_number: '01366', sequence_id: '1', template: NIRSpec
+      Bright Object Time Series, time: '21:37:27.645', visit_group: '02', visit_id: '01366003001',
+    visit_number: '001'}
+  origin: STSCI
+  oss_software_version: 008.004.011.000
+  pointing: {dec_v1: -3.4020979990013953, pa_v3: 108.66462974548851, ra_v1: 217.48014127197786}
+  prd_software_version: PRDOPSSOC-072
+  program: {category: ERS, pi_name: 'Meech, Annabella', science_category: Planets
+      and Planet Formation, title: The Transiting Exoplanet Community Early Release
+      Science Program}
+  pwfseet: 59790.60304303241
+  ref_file:
+    area: {name: N/A}
+    camera: {name: 'crds://jwst_nirspec_camera_0007.asdf'}
+    collimator: {name: 'crds://jwst_nirspec_collimator_0007.asdf'}
+    crds: {context_used: jwst_1464.pmap, sw_version: 13.0.6}
+    dark: {name: 'crds://jwst_nirspec_dark_0377.fits'}
+    dflat: {name: N/A}
+    disperser: {name: 'crds://jwst_nirspec_disperser_0059.asdf'}
+    distortion: {name: N/A}
+    fflat: {name: N/A}
+    filteroffset: {name: N/A}
+    flat: {name: 'crds://jwst_nirspec_flat_0064.fits'}
+    fore: {name: 'crds://jwst_nirspec_fore_0044.asdf'}
+    fpa: {name: 'crds://jwst_nirspec_fpa_0008.asdf'}
+    gain: {name: 'crds://jwst_nirspec_gain_0025.fits'}
+    ifufore: {name: N/A}
+    ifupost: {name: N/A}
+    ifuslicer: {name: N/A}
+    linearity: {name: 'crds://jwst_nirspec_linearity_0024.fits'}
+    mask: {name: 'crds://jwst_nirspec_mask_0051.fits'}
+    msa: {name: 'crds://jwst_nirspec_msa_0008.asdf'}
+    ote: {name: 'crds://jwst_nirspec_ote_0010.asdf'}
+    photom: {name: N/A}
+    readnoise: {name: 'crds://jwst_nirspec_readnoise_0043.fits'}
+    regions: {name: N/A}
+    saturation: {name: 'crds://jwst_nirspec_saturation_0028.fits'}
+    sflat: {name: N/A}
+    specwcs: {name: N/A}
+    superbias: {name: 'crds://jwst_nirspec_superbias_0333.fits'}
+    wavelengthrange: {name: 'crds://jwst_nirspec_wavelengthrange_0006.asdf'}
+  subarray: {fastaxis: 2, name: SUB32, slowaxis: 1, xsize: 32, xstart: 1399, ysize: 32,
+    ystart: 975}
+  target: {catalog_name: WASP-39, category: Star, dec: -3.444499321649294, dec_uncertainty: 0.1,
+    description: Exoplanet Systems, proper_motion_dec: 0.000345, proper_motion_epoch: '2015-07-02
+      12:00:00.0000000', proper_motion_ra: -0.01905299998720449, proposer_dec: -3.4445,
+    proposer_name: WASP-39, proposer_ra: 217.32664791666662, ra: 217.32661038621123,
+    ra_uncertainty: 0.1, type: FIXED}
+  telescope: JWST
+  time: {barycentric_correction: 62.59874829556793, barycentric_expend: 59790.90173985811,
+    barycentric_expmid: 59790.901739395194, barycentric_expstart: 59790.90173893227,
+    heliocentric_correction: 59.42591044586152, heliocentric_expend: 59790.90170313545,
+    heliocentric_expmid: 59790.901702672534, heliocentric_expstart: 59790.90170220961}
+  time_sys: UTC
+  time_unit: s
+  velocity_aberration: {scale_factor: 0.9999036402975443, va_dec_ref: -3.4434519587928727,
+    va_ra_ref: 217.3267928465821}
+  visit: {crowded_field: false, engdb_pointing_quality: CALCULATED_TRACK_TR_202111,
+    engineering_quality: SUSPECT, exp_only: false, internal_target: false, start_time: '2022-07-30
+      20:46:32.4950000', status: SUCCESSFUL, too_visit: false, total_exposures: 3,
+    tsovisit: true, type: PRIME_TARGETED_FIXED}
+  wcs: !<tag:stsci.edu:gwcs/wcs-1.4.0>
+    name: ''
+    pixel_shape: null
+    steps:
+    - !<tag:stsci.edu:gwcs/step-1.3.0>
+      frame: !<tag:stsci.edu:gwcs/frame2d-1.2.0>
+        axes_names: [x, y]
+        axes_order: [0, 1]
+        axis_physical_types: ['custom:x', 'custom:y']
+        name: detector
+        unit: [!unit/unit-1.0.0 pixel, !unit/unit-1.0.0 pixel]
+      transform: !transform/compose-1.3.0
+        bounding_box: !transform/property/bounding_box-1.1.0
+          ignore: []
+          intervals:
+            x: [-0.5, 31.5]
+            y: [-0.5, 31.5]
+          order: F
+        forward:
+        - !transform/concatenate-1.3.0
+          forward:
+          - !transform/shift-1.3.0
+            inputs: [x]
+            offset: 1398.0
+            outputs: [y]
+          - !transform/shift-1.3.0
+            inputs: [x]
+            offset: 974.0
+            outputs: [y]
+          inputs: [x0, x1]
+          outputs: [y0, y1]
+        - !transform/identity-1.3.0
+          inputs: [x0, x1]
+          n_dims: 2
+          outputs: [x0, x1]
+        inputs: [x, y]
+        name: dms2sca
+        outputs: [x, y]
+    - !<tag:stsci.edu:gwcs/step-1.3.0>
+      frame: !<tag:stsci.edu:gwcs/frame2d-1.2.0>
+        axes_names: [x, y]
+        axes_order: [0, 1]
+        axis_physical_types: ['custom:x', 'custom:y']
+        name: sca
+        unit: [!unit/unit-1.0.0 pixel, !unit/unit-1.0.0 pixel]
+      transform: !transform/compose-1.3.0
+        forward:
+        - !transform/compose-1.3.0
+          forward:
+          - !transform/compose-1.3.0
+            forward:
+            - !transform/compose-1.3.0
+              forward:
+              - !transform/affine-1.4.0
+                inputs: [x, y]
+                matrix: !core/ndarray-1.1.0
+                  source: 0
+                  datatype: float64
+                  byteorder: little
+                  shape: [2, 2]
+                name: fpa_affine_d2s
+                outputs: [x, y]
+                translation: !core/ndarray-1.1.0
+                  source: 1
+                  datatype: float64
+                  byteorder: little
+                  shape: [2]
+              - !transform/concatenate-1.3.0
+                forward:
+                - !transform/shift-1.3.0
+                  inputs: [x]
+                  name: fpa_x_d2s
+                  offset: -0.03817101362613718
+                  outputs: [y]
+                - !transform/shift-1.3.0
+                  inputs: [x]
+                  name: fpa_y_d2s
+                  offset: -0.018423
+                  outputs: [y]
+                inputs: [x0, x1]
+                outputs: [y0, y1]
+              inputs: [x, y]
+              inverse: !transform/compose-1.3.0
+                forward:
+                - !transform/concatenate-1.3.0
+                  forward:
+                  - !transform/shift-1.3.0
+                    inputs: [x]
+                    name: fpa_x_s2d
+                    offset: 0.03817101362613718
+                    outputs: [y]
+                  - !transform/shift-1.3.0
+                    inputs: [x]
+                    name: fpa_y_s2d
+                    offset: 0.018423
+                    outputs: [y]
+                  inputs: [x0, x1]
+                  outputs: [y0, y1]
+                - !transform/affine-1.4.0
+                  inputs: [x, y]
+                  matrix: !core/ndarray-1.1.0
+                    source: 2
+                    datatype: float64
+                    byteorder: little
+                    shape: [2, 2]
+                  name: fpa_affine_s2d
+                  outputs: [x, y]
+                  translation: !core/ndarray-1.1.0
+                    source: 3
+                    datatype: float64
+                    byteorder: little
+                    shape: [2]
+                inputs: [x0, x1]
+                outputs: [x, y]
+              outputs: [y0, y1]
+            - !transform/compose-1.3.0
+              forward:
+              - !transform/compose-1.3.0
+                forward:
+                - !transform/compose-1.3.0
+                  forward:
+                  - !transform/remap_axes-1.4.0
+                    inputs: [x0, x1]
+                    inverse: !transform/identity-1.3.0
+                      inputs: [x0, x1]
+                      n_dims: 2
+                      outputs: [x0, x1]
+                    mapping: [0, 1, 0, 1]
+                    name: camera_inmap
+                    outputs: [x0, x1, x2, x3]
+                  - !transform/concatenate-1.3.0
+                    forward:
+                    - !transform/polynomial-1.2.0
+                      coefficients: !core/ndarray-1.1.0
+                        source: 4
+                        datatype: float64
+                        byteorder: little
+                        shape: [6, 6]
+                      domain:
+                      - [-1, 1]
+                      - [-1, 1]
+                      inputs: [x, y]
+                      inverse: !transform/polynomial-1.2.0
+                        coefficients: !core/ndarray-1.1.0
+                          source: 5
+                          datatype: float64
+                          byteorder: little
+                          shape: [6, 6]
+                        domain:
+                        - [-1, 1]
+                        - [-1, 1]
+                        inputs: [x, y]
+                        name: camera_x_backward
+                        outputs: [z]
+                        window:
+                        - [-1, 1]
+                        - [-1, 1]
+                      name: camera_x_forward
+                      outputs: [z]
+                      window:
+                      - [-1, 1]
+                      - [-1, 1]
+                    - !transform/polynomial-1.2.0
+                      coefficients: !core/ndarray-1.1.0
+                        source: 6
+                        datatype: float64
+                        byteorder: little
+                        shape: [6, 6]
+                      domain:
+                      - [-1, 1]
+                      - [-1, 1]
+                      inputs: [x, y]
+                      inverse: !transform/polynomial-1.2.0
+                        coefficients: !core/ndarray-1.1.0
+                          source: 7
+                          datatype: float64
+                          byteorder: little
+                          shape: [6, 6]
+                        domain:
+                        - [-1, 1]
+                        - [-1, 1]
+                        inputs: [x, y]
+                        name: camera_y_backward
+                        outputs: [z]
+                        window:
+                        - [-1, 1]
+                        - [-1, 1]
+                      name: camera_y_forward
+                      outputs: [z]
+                      window:
+                      - [-1, 1]
+                      - [-1, 1]
+                    inputs: [x0, y0, x1, y1]
+                    outputs: [z0, z1]
+                  inputs: [x0, x1]
+                  outputs: [z0, z1]
+                - !transform/identity-1.3.0
+                  inputs: [x0, x1]
+                  inverse: !transform/remap_axes-1.4.0
+                    inputs: [x0, x1]
+                    mapping: [0, 1, 0, 1]
+                    outputs: [x0, x1, x2, x3]
+                  n_dims: 2
+                  name: camera_outmap
+                  outputs: [x0, x1]
+                inputs: [x0, x1]
+                outputs: [x0, x1]
+              - !transform/compose-1.3.0
+                forward:
+                - !transform/compose-1.3.0
+                  forward:
+                  - !transform/concatenate-1.3.0
+                    forward:
+                    - !transform/shift-1.3.0
+                      inputs: [x]
+                      name: camera_xincen_d2s
+                      offset: 2.38656283331e-06
+                      outputs: [y]
+                    - !transform/shift-1.3.0
+                      inputs: [x]
+                      name: camera_yincen_d2s
+                      offset: -0.000218347262797
+                      outputs: [y]
+                    inputs: [x0, x1]
+                    outputs: [y0, y1]
+                  - !transform/affine-1.4.0
+                    inputs: [x, y]
+                    matrix: !core/ndarray-1.1.0
+                      source: 8
+                      datatype: float64
+                      byteorder: little
+                      shape: [2, 2]
+                    name: camera_affine_d2s
+                    outputs: [x, y]
+                    translation: !core/ndarray-1.1.0
+                      source: 9
+                      datatype: float64
+                      byteorder: little
+                      shape: [2]
+                  inputs: [x0, x1]
+                  outputs: [x, y]
+                - !transform/concatenate-1.3.0
+                  forward:
+                  - !transform/shift-1.3.0
+                    inputs: [x]
+                    name: camera_xoutcen_d2s
+                    offset: 0.000143898033
+                    outputs: [y]
+                  - !transform/shift-1.3.0
+                    inputs: [x]
+                    name: camera_youtcen_d2s
+                    offset: 0.293606022006
+                    outputs: [y]
+                  inputs: [x0, x1]
+                  outputs: [y0, y1]
+                inputs: [x0, x1]
+                outputs: [y0, y1]
+              inputs: [x0, x1]
+              outputs: [y0, y1]
+            inputs: [x, y]
+            outputs: [y0, y1]
+          - !<tag:stsci.edu:jwst_pipeline/coords-1.2.0>
+            inputs: [x, y]
+            model_type: unitless2directional
+            name: unitless2directional_cosines
+            outputs: [x, y, z]
+          inputs: [x, y]
+          outputs: [x, y, z]
+        - !<tag:stsci.edu:jwst_pipeline/rotation_sequence-1.2.0>
+          angles: [-6.315935428978668e-17, -2.8869493210726838e-05, 0.0, 0.0]
+          axes_order: xyzy
+          inputs: [x, y, z]
+          name: rotation
+          outputs: [x, y, z]
+        inputs: [x, y]
+        name: det2gwa
+        outputs: [angle1, angle2, angle3]
+    - !<tag:stsci.edu:gwcs/step-1.3.0>
+      frame: !<tag:stsci.edu:gwcs/frame2d-1.2.0>
+        axes_names: [alpha_in, beta_in]
+        axes_order: [0, 1]
+        axis_physical_types: ['custom:alpha_in', 'custom:beta_in']
+        name: gwa
+        unit: [!unit/unit-1.0.0 rad, !unit/unit-1.0.0 rad]
+      transform: !transform/compose-1.3.0
+        forward:
+        - !transform/compose-1.3.0
+          forward:
+          - !transform/compose-1.3.0
+            forward:
+            - !transform/compose-1.3.0
+              forward:
+              - &id005 !transform/concatenate-1.3.0
+                forward:
+                - !transform/concatenate-1.3.0
+                  forward:
+                  - !transform/multiply-1.3.0
+                    forward:
+                    - !transform/constant-1.5.0
+                      dimensions: 1
+                      inputs: [x]
+                      outputs: [y]
+                      value: -1.0
+                    - !transform/identity-1.3.0
+                      inputs: [x0]
+                      outputs: [x0]
+                    inputs: [x]
+                    outputs: [y]
+                  - !transform/multiply-1.3.0
+                    forward:
+                    - !transform/constant-1.5.0
+                      dimensions: 1
+                      inputs: [x]
+                      outputs: [y]
+                      value: -1.0
+                    - !transform/identity-1.3.0
+                      inputs: [x0]
+                      outputs: [x0]
+                    inputs: [x]
+                    outputs: [y]
+                  inputs: [x0, x1]
+                  outputs: [y0, y1]
+                - !transform/identity-1.3.0
+                  inputs: [x0]
+                  outputs: [x0]
+                inputs: [x00, x10, x01]
+                outputs: [y0, y1, x0]
+              - !<tag:stsci.edu:jwst_pipeline/rotation_sequence-1.2.0>
+                angles: [-0.0, -0.0, 2.8869493210726838e-05, 6.315935428978668e-17]
+                axes_order: yzyx
+                inputs: [x, y, z]
+                outputs: [x, y, z]
+              inputs: [x00, x10, x01]
+              outputs: [x, y, z]
+            - !<tag:stsci.edu:jwst_pipeline/coords-1.2.0>
+              inputs: [x, y, z]
+              model_type: directional2unitless
+              name: directional_cosines2unitless
+              outputs: [x, y]
+            inputs: [x00, x10, x01]
+            outputs: [x, y]
+          - !transform/compose-1.3.0
+            forward:
+            - !transform/compose-1.3.0
+              forward:
+              - !transform/compose-1.3.0
+                forward:
+                - !transform/remap_axes-1.4.0
+                  inputs: [x0, x1]
+                  inverse: &id004 !transform/identity-1.3.0
+                    inputs: [x0, x1]
+                    n_dims: 2
+                    outputs: [x0, x1]
+                  mapping: [0, 1, 0, 1]
+                  name: collimator_inmap
+                  outputs: [x0, x1, x2, x3]
+                - !transform/concatenate-1.3.0
+                  forward:
+                  - !transform/polynomial-1.2.0
+                    coefficients: !core/ndarray-1.1.0
+                      source: 10
+                      datatype: float64
+                      byteorder: little
+                      shape: [6, 6]
+                    domain:
+                    - [-1, 1]
+                    - [-1, 1]
+                    inputs: [x, y]
+                    inverse: &id002 !transform/polynomial-1.2.0
+                      coefficients: !core/ndarray-1.1.0
+                        source: 11
+                        datatype: float64
+                        byteorder: little
+                        shape: [6, 6]
+                      domain:
+                      - [-1, 1]
+                      - [-1, 1]
+                      inputs: [x, y]
+                      name: collimator_x_backward
+                      outputs: [z]
+                      window:
+                      - [-1, 1]
+                      - [-1, 1]
+                    name: collimator_x_forward
+                    outputs: [z]
+                    window:
+                    - [-1, 1]
+                    - [-1, 1]
+                  - !transform/polynomial-1.2.0
+                    coefficients: !core/ndarray-1.1.0
+                      source: 12
+                      datatype: float64
+                      byteorder: little
+                      shape: [6, 6]
+                    domain:
+                    - [-1, 1]
+                    - [-1, 1]
+                    inputs: [x, y]
+                    inverse: &id003 !transform/polynomial-1.2.0
+                      coefficients: !core/ndarray-1.1.0
+                        source: 13
+                        datatype: float64
+                        byteorder: little
+                        shape: [6, 6]
+                      domain:
+                      - [-1, 1]
+                      - [-1, 1]
+                      inputs: [x, y]
+                      name: collimator_y_backward
+                      outputs: [z]
+                      window:
+                      - [-1, 1]
+                      - [-1, 1]
+                    name: collimator_y_forward
+                    outputs: [z]
+                    window:
+                    - [-1, 1]
+                    - [-1, 1]
+                  inputs: [x0, y0, x1, y1]
+                  outputs: [z0, z1]
+                inputs: [x0, x1]
+                outputs: [z0, z1]
+              - !transform/identity-1.3.0
+                inputs: [x0, x1]
+                inverse: &id001 !transform/remap_axes-1.4.0
+                  inputs: [x0, x1]
+                  mapping: [0, 1, 0, 1]
+                  outputs: [x0, x1, x2, x3]
+                n_dims: 2
+                name: collimator_outmap
+                outputs: [x0, x1]
+              inputs: [x0, x1]
+              outputs: [x0, x1]
+            - !transform/compose-1.3.0
+              forward:
+              - !transform/compose-1.3.0
+                forward:
+                - !transform/concatenate-1.3.0
+                  forward:
+                  - !transform/shift-1.3.0
+                    inputs: [x]
+                    name: collimator_xincen_d2s
+                    offset: 0.000143900694035
+                    outputs: [y]
+                  - !transform/shift-1.3.0
+                    inputs: [x]
+                    name: collimator_yincen_d2s
+                    offset: 0.293605933112
+                    outputs: [y]
+                  inputs: [x0, x1]
+                  outputs: [y0, y1]
+                - !transform/affine-1.4.0
+                  inputs: [x, y]
+                  matrix: !core/ndarray-1.1.0
+                    source: 14
+                    datatype: float64
+                    byteorder: little
+                    shape: [2, 2]
+                  name: collimator_affine_d2s
+                  outputs: [x, y]
+                  translation: !core/ndarray-1.1.0
+                    source: 15
+                    datatype: float64
+                    byteorder: little
+                    shape: [2]
+                inputs: [x0, x1]
+                outputs: [x, y]
+              - !transform/concatenate-1.3.0
+                forward:
+                - !transform/shift-1.3.0
+                  inputs: [x]
+                  name: collimator_xoutcen_d2s
+                  offset: 5.526841e-06
+                  outputs: [y]
+                - !transform/shift-1.3.0
+                  inputs: [x]
+                  name: collimator_youtcen_d2s
+                  offset: -0.000346042594
+                  outputs: [y]
+                inputs: [x0, x1]
+                outputs: [y0, y1]
+              inputs: [x0, x1]
+              outputs: [y0, y1]
+            inputs: [x0, x1]
+            outputs: [y0, y1]
+          inputs: [x00, x10, x01]
+          outputs: [y0, y1]
+        - !transform/compose-1.3.0
+          forward:
+          - !transform/remap_axes-1.4.0
+            inputs: [x0, x1]
+            mapping: [0, 1, 1]
+            outputs: [x0, x1, x2]
+          - !transform/concatenate-1.3.0
+            forward:
+            - !transform/identity-1.3.0
+              inputs: [x0, x1]
+              n_dims: 2
+              outputs: [x0, x1]
+            - !transform/constant-1.5.0
+              dimensions: 1
+              inputs: [x]
+              outputs: [y]
+              value: 1.1e-06
+            inputs: [x0, x1, x]
+            outputs: [x0, x1, y]
+          inputs: [x0, x1]
+          outputs: [x0, x1, y]
+        inputs: [angle1, angle2, angle3]
+        inverse: !transform/compose-1.3.0
+          forward:
+          - !transform/compose-1.3.0
+            forward:
+            - !transform/compose-1.3.0
+              forward:
+              - !transform/compose-1.3.0
+                forward:
+                - !transform/compose-1.3.0
+                  forward:
+                  - !transform/concatenate-1.3.0
+                    forward:
+                    - !transform/shift-1.3.0
+                      inputs: [x]
+                      name: collimator_xoutcen_d2s
+                      offset: -5.526841e-06
+                      outputs: [y]
+                    - !transform/shift-1.3.0
+                      inputs: [x]
+                      name: collimator_youtcen_d2s
+                      offset: 0.000346042594
+                      outputs: [y]
+                    inputs: [x0, x1]
+                    outputs: [y0, y1]
+                  - !transform/compose-1.3.0
+                    forward:
+                    - !transform/affine-1.4.0
+                      inputs: [x, y]
+                      matrix: !core/ndarray-1.1.0
+                        source: 16
+                        datatype: float64
+                        byteorder: little
+                        shape: [2, 2]
+                      outputs: [x, y]
+                      translation: !core/ndarray-1.1.0
+                        source: 17
+                        datatype: float64
+                        byteorder: little
+                        shape: [2]
+                    - !transform/concatenate-1.3.0
+                      forward:
+                      - !transform/shift-1.3.0
+                        inputs: [x]
+                        name: collimator_xincen_d2s
+                        offset: -0.000143900694035
+                        outputs: [y]
+                      - !transform/shift-1.3.0
+                        inputs: [x]
+                        name: collimator_yincen_d2s
+                        offset: -0.293605933112
+                        outputs: [y]
+                      inputs: [x0, x1]
+                      outputs: [y0, y1]
+                    inputs: [x, y]
+                    outputs: [y0, y1]
+                  inputs: [x0, x1]
+                  outputs: [y0, y1]
+                - !transform/compose-1.3.0
+                  forward:
+                  - *id001
+                  - !transform/compose-1.3.0
+                    forward:
+                    - !transform/concatenate-1.3.0
+                      forward:
+                      - *id002
+                      - *id003
+                      inputs: [x0, y0, x1, y1]
+                      outputs: [z0, z1]
+                    - *id004
+                    inputs: [x0, y0, x1, y1]
+                    outputs: [x0, x1]
+                  inputs: [x0, x1]
+                  outputs: [x0, x1]
+                inputs: [x0, x1]
+                outputs: [x0, x1]
+              - !<tag:stsci.edu:jwst_pipeline/coords-1.2.0>
+                inputs: [x, y]
+                model_type: unitless2directional
+                outputs: [x, y, z]
+              inputs: [x0, x1]
+              outputs: [x, y, z]
+            - !<tag:stsci.edu:jwst_pipeline/rotation_sequence-1.2.0>
+              angles: [-6.315935428978668e-17, -2.8869493210726838e-05, 0.0, 0.0]
+              axes_order: xyzy
+              inputs: [x, y, z]
+              outputs: [x, y, z]
+            inputs: [x0, x1]
+            outputs: [x, y, z]
+          - *id005
+          inputs: [x0, x1]
+          outputs: [y0, y1, x0]
+        name: gwa2msa
+        outputs: [x_msa, y_msa, lam]
+    - !<tag:stsci.edu:gwcs/step-1.3.0>
+      frame: !<tag:stsci.edu:gwcs/frame2d-1.2.0>
+        axes_names: [x_msa, y_msa]
+        axes_order: [0, 1]
+        axis_physical_types: ['custom:x_msa', 'custom:y_msa']
+        name: msa
+        unit: [!unit/unit-1.0.0 m, !unit/unit-1.0.0 m]
+      transform: !transform/compose-1.3.0
+        forward:
+        - !transform/compose-1.3.0
+          forward:
+          - !transform/remap_axes-1.4.0
+            inputs: [x0, x1, x2]
+            inverse: &id012 !transform/identity-1.3.0
+              inputs: [x0, x1, x2]
+              n_dims: 3
+              outputs: [x0, x1, x2]
+            mapping: [0, 1, 2, 2]
+            name: msa2fore_mapping
+            outputs: [x0, x1, x2, x3]
+          - !transform/concatenate-1.3.0
+            forward:
+            - !transform/compose-1.3.0
+              forward:
+              - !transform/compose-1.3.0
+                forward:
+                - !transform/compose-1.3.0
+                  forward:
+                  - !transform/remap_axes-1.4.0
+                    inputs: [x0, x1, x2]
+                    inverse: &id010 !transform/identity-1.3.0
+                      inputs: [x0, x1]
+                      n_dims: 2
+                      outputs: [x0, x1]
+                    mapping: [0, 1, 2, 0, 1, 2]
+                    name: fore_inmap
+                    outputs: [x0, x1, x2, x3, x4, x5]
+                  - !transform/concatenate-1.3.0
+                    forward:
+                    - !transform/add-1.3.0
+                      forward:
+                      - !transform/compose-1.3.0
+                        forward:
+                        - !transform/remap_axes-1.4.0
+                          inputs: [x0, x1, x2]
+                          mapping: [0, 1]
+                          n_inputs: 3
+                          outputs: [x0, x1]
+                        - !transform/polynomial-1.2.0
+                          coefficients: !core/ndarray-1.1.0
+                            source: 18
+                            datatype: float64
+                            byteorder: little
+                            shape: [6, 6]
+                          domain:
+                          - [-1, 1]
+                          - [-1, 1]
+                          inputs: [x, y]
+                          name: fore_x_forw
+                          outputs: [z]
+                          window:
+                          - [-1, 1]
+                          - [-1, 1]
+                        inputs: [x0, x1, x2]
+                        outputs: [z]
+                      - !transform/multiply-1.3.0
+                        forward:
+                        - !transform/compose-1.3.0
+                          forward:
+                          - !transform/remap_axes-1.4.0
+                            inputs: [x0, x1, x2]
+                            mapping: [0, 1]
+                            n_inputs: 3
+                            outputs: [x0, x1]
+                          - !transform/polynomial-1.2.0
+                            coefficients: !core/ndarray-1.1.0
+                              source: 19
+                              datatype: float64
+                              byteorder: little
+                              shape: [6, 6]
+                            domain:
+                            - [-1, 1]
+                            - [-1, 1]
+                            inputs: [x, y]
+                            name: fore_x_forwdist
+                            outputs: [z]
+                            window:
+                            - [-1, 1]
+                            - [-1, 1]
+                          inputs: [x0, x1, x2]
+                          outputs: [z]
+                        - !transform/compose-1.3.0
+                          forward:
+                          - !transform/remap_axes-1.4.0
+                            inputs: [x0, x1, x2]
+                            mapping: [2]
+                            outputs: [x0]
+                          - !transform/identity-1.3.0
+                            inputs: [x0]
+                            outputs: [x0]
+                          inputs: [x0, x1, x2]
+                          outputs: [x0]
+                        inputs: [x0, x1, x2]
+                        outputs: [z]
+                      inputs: [x0, x1, x2]
+                      inverse: &id008 !transform/add-1.3.0
+                        forward:
+                        - !transform/compose-1.3.0
+                          forward:
+                          - !transform/remap_axes-1.4.0
+                            inputs: [x0, x1, x2]
+                            mapping: [0, 1]
+                            n_inputs: 3
+                            outputs: [x0, x1]
+                          - !transform/polynomial-1.2.0
+                            coefficients: !core/ndarray-1.1.0
+                              source: 20
+                              datatype: float64
+                              byteorder: little
+                              shape: [6, 6]
+                            domain:
+                            - [-1, 1]
+                            - [-1, 1]
+                            inputs: [x, y]
+                            name: fore_x_back
+                            outputs: [z]
+                            window:
+                            - [-1, 1]
+                            - [-1, 1]
+                          inputs: [x0, x1, x2]
+                          outputs: [z]
+                        - !transform/multiply-1.3.0
+                          forward:
+                          - !transform/compose-1.3.0
+                            forward:
+                            - !transform/remap_axes-1.4.0
+                              inputs: [x0, x1, x2]
+                              mapping: [0, 1]
+                              n_inputs: 3
+                              outputs: [x0, x1]
+                            - !transform/polynomial-1.2.0
+                              coefficients: !core/ndarray-1.1.0
+                                source: 21
+                                datatype: float64
+                                byteorder: little
+                                shape: [6, 6]
+                              domain:
+                              - [-1, 1]
+                              - [-1, 1]
+                              inputs: [x, y]
+                              name: fore_x_backdist
+                              outputs: [z]
+                              window:
+                              - [-1, 1]
+                              - [-1, 1]
+                            inputs: [x0, x1, x2]
+                            outputs: [z]
+                          - !transform/compose-1.3.0
+                            forward:
+                            - !transform/remap_axes-1.4.0
+                              inputs: [x0, x1, x2]
+                              mapping: [2]
+                              outputs: [x0]
+                            - !transform/identity-1.3.0
+                              inputs: [x0]
+                              outputs: [x0]
+                            inputs: [x0, x1, x2]
+                            outputs: [x0]
+                          inputs: [x0, x1, x2]
+                          outputs: [z]
+                        inputs: [x0, x1, x2]
+                        outputs: [z]
+                      outputs: [z]
+                    - !transform/add-1.3.0
+                      forward:
+                      - !transform/compose-1.3.0
+                        forward:
+                        - !transform/remap_axes-1.4.0
+                          inputs: [x0, x1, x2]
+                          mapping: [0, 1]
+                          n_inputs: 3
+                          outputs: [x0, x1]
+                        - !transform/polynomial-1.2.0
+                          coefficients: !core/ndarray-1.1.0
+                            source: 22
+                            datatype: float64
+                            byteorder: little
+                            shape: [6, 6]
+                          domain:
+                          - [-1, 1]
+                          - [-1, 1]
+                          inputs: [x, y]
+                          name: fore_y_forw
+                          outputs: [z]
+                          window:
+                          - [-1, 1]
+                          - [-1, 1]
+                        inputs: [x0, x1, x2]
+                        outputs: [z]
+                      - !transform/multiply-1.3.0
+                        forward:
+                        - !transform/compose-1.3.0
+                          forward:
+                          - !transform/remap_axes-1.4.0
+                            inputs: [x0, x1, x2]
+                            mapping: [0, 1]
+                            n_inputs: 3
+                            outputs: [x0, x1]
+                          - !transform/polynomial-1.2.0
+                            coefficients: !core/ndarray-1.1.0
+                              source: 23
+                              datatype: float64
+                              byteorder: little
+                              shape: [6, 6]
+                            domain:
+                            - [-1, 1]
+                            - [-1, 1]
+                            inputs: [x, y]
+                            name: fore_y_forwdist
+                            outputs: [z]
+                            window:
+                            - [-1, 1]
+                            - [-1, 1]
+                          inputs: [x0, x1, x2]
+                          outputs: [z]
+                        - !transform/compose-1.3.0
+                          forward:
+                          - !transform/remap_axes-1.4.0
+                            inputs: [x0, x1, x2]
+                            mapping: [2]
+                            outputs: [x0]
+                          - !transform/identity-1.3.0
+                            inputs: [x0]
+                            outputs: [x0]
+                          inputs: [x0, x1, x2]
+                          outputs: [x0]
+                        inputs: [x0, x1, x2]
+                        outputs: [z]
+                      inputs: [x0, x1, x2]
+                      inverse: &id009 !transform/add-1.3.0
+                        forward:
+                        - !transform/compose-1.3.0
+                          forward:
+                          - !transform/remap_axes-1.4.0
+                            inputs: [x0, x1, x2]
+                            mapping: [0, 1]
+                            n_inputs: 3
+                            outputs: [x0, x1]
+                          - !transform/polynomial-1.2.0
+                            coefficients: !core/ndarray-1.1.0
+                              source: 24
+                              datatype: float64
+                              byteorder: little
+                              shape: [6, 6]
+                            domain:
+                            - [-1, 1]
+                            - [-1, 1]
+                            inputs: [x, y]
+                            name: fore_y_back
+                            outputs: [z]
+                            window:
+                            - [-1, 1]
+                            - [-1, 1]
+                          inputs: [x0, x1, x2]
+                          outputs: [z]
+                        - !transform/multiply-1.3.0
+                          forward:
+                          - !transform/compose-1.3.0
+                            forward:
+                            - !transform/remap_axes-1.4.0
+                              inputs: [x0, x1, x2]
+                              mapping: [0, 1]
+                              n_inputs: 3
+                              outputs: [x0, x1]
+                            - !transform/polynomial-1.2.0
+                              coefficients: !core/ndarray-1.1.0
+                                source: 25
+                                datatype: float64
+                                byteorder: little
+                                shape: [6, 6]
+                              domain:
+                              - [-1, 1]
+                              - [-1, 1]
+                              inputs: [x, y]
+                              name: fore_y_backdist
+                              outputs: [z]
+                              window:
+                              - [-1, 1]
+                              - [-1, 1]
+                            inputs: [x0, x1, x2]
+                            outputs: [z]
+                          - !transform/compose-1.3.0
+                            forward:
+                            - !transform/remap_axes-1.4.0
+                              inputs: [x0, x1, x2]
+                              mapping: [2]
+                              outputs: [x0]
+                            - !transform/identity-1.3.0
+                              inputs: [x0]
+                              outputs: [x0]
+                            inputs: [x0, x1, x2]
+                            outputs: [x0]
+                          inputs: [x0, x1, x2]
+                          outputs: [z]
+                        inputs: [x0, x1, x2]
+                        outputs: [z]
+                      outputs: [z]
+                    inputs: [x00, x10, x20, x01, x11, x21]
+                    outputs: [z0, z1]
+                  inputs: [x0, x1, x2]
+                  outputs: [z0, z1]
+                - !transform/identity-1.3.0
+                  inputs: [x0, x1]
+                  inverse: &id007 !transform/remap_axes-1.4.0
+                    inputs: [x0, x1, x2]
+                    mapping: [0, 1, 2, 0, 1, 2]
+                    outputs: [x0, x1, x2, x3, x4, x5]
+                  n_dims: 2
+                  name: fore_outmap
+                  outputs: [x0, x1]
+                inputs: [x0, x1, x2]
+                outputs: [x0, x1]
+              - !transform/compose-1.3.0
+                forward:
+                - !transform/compose-1.3.0
+                  forward:
+                  - !transform/concatenate-1.3.0
+                    forward:
+                    - !transform/shift-1.3.0
+                      inputs: [x]
+                      name: fore_xincen_d2s
+                      offset: 0.00012158723176891115
+                      outputs: [y]
+                    - !transform/shift-1.3.0
+                      inputs: [x]
+                      name: fore_yincen_d2s
+                      offset: 0.0003344748798303659
+                      outputs: [y]
+                    inputs: [x0, x1]
+                    outputs: [y0, y1]
+                  - !transform/affine-1.4.0
+                    inputs: [x, y]
+                    matrix: !core/ndarray-1.1.0
+                      source: 26
+                      datatype: float64
+                      byteorder: little
+                      shape: [2, 2]
+                    name: fore_affine_d2s
+                    outputs: [x, y]
+                    translation: !core/ndarray-1.1.0
+                      source: 27
+                      datatype: float64
+                      byteorder: little
+                      shape: [2]
+                  inputs: [x0, x1]
+                  outputs: [x, y]
+                - !transform/concatenate-1.3.0
+                  forward:
+                  - !transform/shift-1.3.0
+                    inputs: [x]
+                    name: fore_xoutcen_d2s
+                    offset: 0.0
+                    outputs: [y]
+                  - !transform/shift-1.3.0
+                    inputs: [x]
+                    name: fore_youtcen_d2s
+                    offset: 0.0
+                    outputs: [y]
+                  inputs: [x0, x1]
+                  outputs: [y0, y1]
+                inputs: [x0, x1]
+                inverse: &id006 !transform/concatenate-1.3.0
+                  forward:
+                  - !transform/compose-1.3.0
+                    forward:
+                    - !transform/concatenate-1.3.0
+                      forward:
+                      - !transform/shift-1.3.0
+                        inputs: [x]
+                        name: fore_xoutcen_d2s
+                        offset: -0.0
+                        outputs: [y]
+                      - !transform/shift-1.3.0
+                        inputs: [x]
+                        name: fore_youtcen_d2s
+                        offset: -0.0
+                        outputs: [y]
+                      inputs: [x0, x1]
+                      outputs: [y0, y1]
+                    - !transform/compose-1.3.0
+                      forward:
+                      - !transform/affine-1.4.0
+                        inputs: [x, y]
+                        matrix: !core/ndarray-1.1.0
+                          source: 28
+                          datatype: float64
+                          byteorder: little
+                          shape: [2, 2]
+                        outputs: [x, y]
+                        translation: !core/ndarray-1.1.0
+                          source: 29
+                          datatype: float64
+                          byteorder: little
+                          shape: [2]
+                      - !transform/concatenate-1.3.0
+                        forward:
+                        - !transform/shift-1.3.0
+                          inputs: [x]
+                          name: fore_xincen_d2s
+                          offset: -0.00012158723176891115
+                          outputs: [y]
+                        - !transform/shift-1.3.0
+                          inputs: [x]
+                          name: fore_yincen_d2s
+                          offset: -0.0003344748798303659
+                          outputs: [y]
+                        inputs: [x0, x1]
+                        outputs: [y0, y1]
+                      inputs: [x, y]
+                      outputs: [y0, y1]
+                    inputs: [x0, x1]
+                    outputs: [y0, y1]
+                  - !transform/identity-1.3.0
+                    inputs: [x0]
+                    outputs: [x0]
+                  inputs: [x00, x10, x01]
+                  outputs: [y0, y1, x0]
+                outputs: [y0, y1]
+              inputs: [x0, x1, x2]
+              outputs: [y0, y1]
+            - &id011 !transform/identity-1.3.0
+              inputs: [x0]
+              outputs: [x0]
+            inputs: [x00, x10, x20, x01]
+            outputs: [y0, y1, x0]
+          inputs: [x0, x1, x2]
+          outputs: [y0, y1, x0]
+        - !transform/remap_axes-1.4.0
+          inputs: [x0, x1, x2]
+          mapping: [0, 1]
+          n_inputs: 3
+          outputs: [x0, x1]
+        inputs: [x_msa, y_msa, lam]
+        inverse: !transform/compose-1.3.0
+          forward:
+          - !transform/compose-1.3.0
+            forward:
+            - !transform/remap_axes-1.4.0
+              inputs: [x0, x1]
+              mapping: [0, 1, 0, 1]
+              outputs: [x0, x1, x2, x3]
+            - !transform/compose-1.3.0
+              forward:
+              - !transform/concatenate-1.3.0
+                forward:
+                - !transform/compose-1.3.0
+                  forward:
+                  - *id006
+                  - !transform/compose-1.3.0
+                    forward:
+                    - *id007
+                    - !transform/compose-1.3.0
+                      forward:
+                      - !transform/concatenate-1.3.0
+                        forward:
+                        - *id008
+                        - *id009
+                        inputs: [x00, x10, x20, x01, x11, x21]
+                        outputs: [z0, z1]
+                      - *id010
+                      inputs: [x00, x10, x20, x01, x11, x21]
+                      outputs: [x0, x1]
+                    inputs: [x0, x1, x2]
+                    outputs: [x0, x1]
+                  inputs: [x00, x10, x01]
+                  outputs: [x0, x1]
+                - *id011
+                inputs: [x00, x10, x01, x0]
+                outputs: [x00, x10, x01]
+              - *id012
+              inputs: [x00, x10, x01, x0]
+              outputs: [x0, x1, x2]
+            inputs: [x0, x1]
+            outputs: [x0, x1, x2]
+          - !transform/remap_axes-1.4.0
+            inputs: [x0, x1, x2]
+            mapping: [0, 1]
+            n_inputs: 3
+            outputs: [x0, x1]
+          inputs: [x0, x1]
+          outputs: [x0, x1]
+        name: msa2oteip
+        outputs: [x_ote, y_ote]
+    - !<tag:stsci.edu:gwcs/step-1.3.0>
+      frame: !<tag:stsci.edu:gwcs/frame2d-1.2.0>
+        axes_names: [x_oteip, y_oteip]
+        axes_order: [0, 1]
+        axis_physical_types: ['custom:x_oteip', 'custom:y_oteip']
+        name: oteip
+        unit: [!unit/unit-1.0.0 deg, !unit/unit-1.0.0 deg]
+      transform: !transform/compose-1.3.0
+        forward:
+        - !transform/compose-1.3.0
+          forward:
+          - !transform/compose-1.3.0
+            forward:
+            - !transform/compose-1.3.0
+              forward:
+              - !transform/remap_axes-1.4.0
+                inputs: [x0, x1]
+                inverse: !transform/identity-1.3.0
+                  inputs: [x0, x1]
+                  n_dims: 2
+                  outputs: [x0, x1]
+                mapping: [0, 1, 0, 1]
+                name: ote_inmap
+                outputs: [x0, x1, x2, x3]
+              - !transform/concatenate-1.3.0
+                forward:
+                - !transform/polynomial-1.2.0
+                  coefficients: !core/ndarray-1.1.0
+                    source: 30
+                    datatype: float64
+                    byteorder: little
+                    shape: [6, 6]
+                  domain:
+                  - [-1, 1]
+                  - [-1, 1]
+                  inputs: [x, y]
+                  inverse: !transform/polynomial-1.2.0
+                    coefficients: !core/ndarray-1.1.0
+                      source: 31
+                      datatype: float64
+                      byteorder: little
+                      shape: [6, 6]
+                    domain:
+                    - [-1, 1]
+                    - [-1, 1]
+                    inputs: [x, y]
+                    name: ote_x_back
+                    outputs: [z]
+                    window:
+                    - [-1, 1]
+                    - [-1, 1]
+                  name: ote_x_forw
+                  outputs: [z]
+                  window:
+                  - [-1, 1]
+                  - [-1, 1]
+                - !transform/polynomial-1.2.0
+                  coefficients: !core/ndarray-1.1.0
+                    source: 32
+                    datatype: float64
+                    byteorder: little
+                    shape: [6, 6]
+                  domain:
+                  - [-1, 1]
+                  - [-1, 1]
+                  inputs: [x, y]
+                  inverse: !transform/polynomial-1.2.0
+                    coefficients: !core/ndarray-1.1.0
+                      source: 33
+                      datatype: float64
+                      byteorder: little
+                      shape: [6, 6]
+                    domain:
+                    - [-1, 1]
+                    - [-1, 1]
+                    inputs: [x, y]
+                    name: ote_y_backw
+                    outputs: [z]
+                    window:
+                    - [-1, 1]
+                    - [-1, 1]
+                  name: ote_y_forw
+                  outputs: [z]
+                  window:
+                  - [-1, 1]
+                  - [-1, 1]
+                inputs: [x0, y0, x1, y1]
+                outputs: [z0, z1]
+              inputs: [x0, x1]
+              outputs: [z0, z1]
+            - !transform/identity-1.3.0
+              inputs: [x0, x1]
+              inverse: !transform/remap_axes-1.4.0
+                inputs: [x0, x1]
+                mapping: [0, 1, 0, 1]
+                outputs: [x0, x1, x2, x3]
+              n_dims: 2
+              name: ote_outmap
+              outputs: [x0, x1]
+            inputs: [x0, x1]
+            outputs: [x0, x1]
+          - !transform/compose-1.3.0
+            forward:
+            - !transform/compose-1.3.0
+              forward:
+              - !transform/concatenate-1.3.0
+                forward:
+                - !transform/shift-1.3.0
+                  inputs: [x]
+                  name: ote_xincen_d2s
+                  offset: 5.18289805611e-07
+                  outputs: [y]
+                - !transform/shift-1.3.0
+                  inputs: [x]
+                  name: ote_yincen_d2s
+                  offset: 1.92704532397e-09
+                  outputs: [y]
+                inputs: [x0, x1]
+                outputs: [y0, y1]
+              - !transform/affine-1.4.0
+                inputs: [x, y]
+                matrix: !core/ndarray-1.1.0
+                  source: 34
+                  datatype: float64
+                  byteorder: little
+                  shape: [2, 2]
+                name: ote_affine_d2s
+                outputs: [x, y]
+                translation: !core/ndarray-1.1.0
+                  source: 35
+                  datatype: float64
+                  byteorder: little
+                  shape: [2]
+              inputs: [x0, x1]
+              outputs: [x, y]
+            - !transform/concatenate-1.3.0
+              forward:
+              - !transform/shift-1.3.0
+                inputs: [x]
+                name: ote_xoutcen_d2s
+                offset: 0.10539
+                outputs: [y]
+              - !transform/shift-1.3.0
+                inputs: [x]
+                name: ote_youtcen_d2s
+                offset: -0.11913000025
+                outputs: [y]
+              inputs: [x0, x1]
+              outputs: [y0, y1]
+            inputs: [x0, x1]
+            outputs: [y0, y1]
+          inputs: [x0, x1]
+          outputs: [y0, y1]
+        - !transform/concatenate-1.3.0
+          forward:
+          - !transform/scale-1.3.0
+            factor: 3600.0
+            inputs: [x]
+            outputs: [y]
+          - !transform/scale-1.3.0
+            factor: 3600.0
+            inputs: [x]
+            outputs: [y]
+          inputs: [x0, x1]
+          outputs: [y0, y1]
+        inputs: [x_ote, y_ote]
+        name: oteip2v23
+        outputs: [v2, v3]
+    - !<tag:stsci.edu:gwcs/step-1.3.0>
+      frame: !<tag:stsci.edu:gwcs/frame2d-1.2.0>
+        axes_names: [v2, v3]
+        axes_order: [0, 1]
+        axis_physical_types: ['custom:v2', 'custom:v3']
+        name: v2v3
+        unit: [!unit/unit-1.0.0 arcsec, !unit/unit-1.0.0 arcsec]
+      transform: !transform/compose-1.3.0
+        forward:
+        - !transform/concatenate-1.3.0
+          forward:
+          - !transform/scale-1.3.0
+            factor: 0.9999036402975443
+            inputs: [x]
+            name: dva_scale_v2
+            outputs: [y]
+          - !transform/scale-1.3.0
+            factor: 0.9999036402975443
+            inputs: [x]
+            name: dva_scale_v3
+            outputs: [y]
+          inputs: [x0, x1]
+          outputs: [y0, y1]
+        - !transform/concatenate-1.3.0
+          forward:
+          - !transform/shift-1.3.0
+            inputs: [x]
+            name: dva_v2_shift
+            offset: 0.030956804199232878
+            outputs: [y]
+          - !transform/shift-1.3.0
+            inputs: [x]
+            name: dva_v3_shift
+            offset: -0.04566016911992785
+            outputs: [y]
+          inputs: [x0, x1]
+          outputs: [y0, y1]
+        inputs: [v2, v3]
+        name: va_corr
+        outputs: [v2, v3]
+    - !<tag:stsci.edu:gwcs/step-1.3.0>
+      frame: !<tag:stsci.edu:gwcs/frame2d-1.2.0>
+        axes_names: [v2, v3]
+        axes_order: [0, 1]
+        axis_physical_types: ['custom:v2', 'custom:v3']
+        name: v2v3vacorr
+        unit: [!unit/unit-1.0.0 arcsec, !unit/unit-1.0.0 arcsec]
+      transform: !transform/compose-1.3.0
+        forward:
+        - !transform/compose-1.3.0
+          forward:
+          - !transform/compose-1.3.0
+            forward:
+            - !transform/concatenate-1.3.0
+              forward:
+              - !transform/scale-1.3.0
+                factor: 0.0002777777777777778
+                inputs: [x]
+                outputs: [y]
+              - !transform/scale-1.3.0
+                factor: 0.0002777777777777778
+                inputs: [x]
+                outputs: [y]
+              inputs: [x0, x1]
+              outputs: [y0, y1]
+            - !<tag:stsci.edu:gwcs/spherical_cartesian-1.3.0>
+              inputs: [lon, lat]
+              outputs: [x, y, z]
+              transform_type: spherical_to_cartesian
+              wrap_lon_at: 180
+            inputs: [x0, x1]
+            outputs: [x, y, z]
+          - !transform/rotate_sequence_3d-1.1.0
+            angles: [0.0892397138888889, 0.13162535777777779, 108.67390046425132,
+              -3.4445081919480476, -217.32660176554984]
+            axes_order: zyxyz
+            inputs: [x, y, z]
+            outputs: [x, y, z]
+            rotation_type: cartesian
+          inputs: [x0, x1]
+          outputs: [x, y, z]
+        - !<tag:stsci.edu:gwcs/spherical_cartesian-1.3.0>
+          inputs: [x, y, z]
+          outputs: [lon, lat]
+          transform_type: cartesian_to_spherical
+          wrap_lon_at: 360
+        inputs: [v2, v3]
+        name: v2v3_to_sky
+        outputs: [ra, dec]
+    - !<tag:stsci.edu:gwcs/step-1.3.0>
+      frame: !<tag:stsci.edu:gwcs/celestial_frame-1.2.0>
+        axes_names: [lon, lat]
+        axes_order: [0, 1]
+        axis_physical_types: [pos.eq.ra, pos.eq.dec]
+        name: world
+        reference_frame: !<tag:astropy.org:astropy/coordinates/frames/icrs-1.1.0>
+          frame_attributes: {}
+        unit: [!unit/unit-1.0.0 deg, !unit/unit-1.0.0 deg]
+      transform: null
+  wcsinfo: {cd1_1: 1.1168332769444e-05, cd1_2: -2.7037154426713e-05, cd2_1: -2.6310490062287e-05,
+    cd2_2: -1.1117516351314e-05, crpix1: 0.0, crpix2: 0.0, crval1: 217.32689786092,
+    crval2: -3.4438063712335, ctype1: RA---TAN, ctype2: DEC--TAN, cunit1: deg, cunit2: deg,
+    dec_ref: -3.4445081919480476, latpole: -3.4438063712335, lonpole: 180.0, mjdref: 0.0,
+    ra_ref: 217.32660176554984, radesys: ICRS, roll_ref: 108.67390046425132, s_region: POLYGON
+      ICRS  217.326889916 -3.443825082 217.326023055 -3.444180766 217.326381136 -3.445022929
+      217.327247843 -3.444666942, sipmxerr: 0.005431811717689838, specsys: BARYCENT,
+    spectral_order: 0, v2_ref: 321.26297, v3_ref: -473.851288, v3yangle: 138.85295105,
+    velosys: 28889.39, vparity: -1, waverange_end: 1.24e-06, waverange_start: 9.6e-07,
+    wcsaxes: 2, wcsname: world}
+var_flat: !core/ndarray-1.1.0
+  source: fits:VAR_FLAT,1
+  datatype: float32
+  byteorder: big
+  shape: [32, 32]
+var_poisson: !core/ndarray-1.1.0
+  source: fits:VAR_POISSON,1
+  datatype: float32
+  byteorder: big
+  shape: [32, 32]
+var_rnoise: !core/ndarray-1.1.0
+  source: fits:VAR_RNOISE,1
+  datatype: float32
+  byteorder: big
+  shape: [32, 32]
+...
+”BLK 0                                ˘–µ¢*%ﬂ†^êöäH\¨?´Ãî÷ﬂÚ>                ?´Ãî÷ﬂÚ>”BLK 0                             JÁ6‰K˘øy“u.#H•                ”BLK 0                                Uûsnüé∞¸&üiÈ‰‡€«q«q Î@                «q«q Î@”BLK 0                             JÁ6‰K˘øy“u.#H•                ”BLK 0                             w¯7
+5ÄE±L€ÄYœ!/##?ˆMZ?]Ç™ñæñ?-‘I—¢†?5∑ô‚ŒøV∑%◊4¿é∫ÿ«ªq@êÄó'2	?jtNÁÍ?\|$ﬁè@6
+8Èpx¿–sDlk≈b@        Ï[REPÄ?∏KZm≤Œ»?â ü‹<¿ñàó˜hS¿                €òS4≥@ùπ≥ /Î¿Á7«Úá>G@                        Öˆ»ƒ“øKã‡|£))¿                                d‡@T«d¿                                        ”BLK 0                             ˇ¶ôó’£Xó˛Ÿèdn4Æ;C∏-ZøåπWÓÑjïø]^!¬Ü’å?È—Qg_ÿ‘?∂8ÑHÃÜ4@‰íGã/Av¿πﬁ≥⁄uÏÔ?A∑êMÀÍøi“W∞q¿ó–Eç∫5@G^+Êm¿        fsOÓ∞f?Cz(S±òøM◊¿3@ö‘ÿ+z2@                $=/æ≥ë¿˛oâ§Ô5@“e˙K¿                        /
+)	ÎÓøÃ‡dÏjå2¿                                ùﬁHÖ h@                                        ”BLK 0                             ‚!B(Gê«\ÄM:ˇeƒœÍF%é5?¿´≈Ù€Ô?¢<–Ò?‡¥#o Ï@VAÔ¥8¿∑w}˛ê@GR¸Ù¿uîø∆Ì©6C©ëø7ÆQ€IÕªø±#¡"à¸ø> ﬁNv–L@        ä;m¡©—?1‡¢k"@~∞7Ö(4¿‰úOê?o¿                ≈…*D_üøæ9+"≥øò£ÍõT@                        Ô«˜N”∫¿hÁÊ-k¿                                Ëç:ﬂ∏1B¿                                        ”BLK 0                             ^©’aπ>/ä∫°ñ0\ü∆∫·/ìË%œ7ø¿˝¶êÀ?Ê†‡nDÒø°OÄﬂö˜‰ø£owΩírD@üæ„Æ/ì¿ÏÜÕhï?‘6‡N˝ñøLê¢ w.éø`%GL]@qƒ
+m˘i¿        [Iˇà—øE•WMó„¿fâ|ëwúB@√˙í5T@                ´
+Ã™Ûƒø∫⁄Êıì•ø7ÅÕX¿                        πœ≠Y>7@≠¿(~‚e@                                {(ïÜCúD@                                        ”BLK 0                                Õœˆ3Ë‹‘QòwbSˇy¯≥x· @≠xJ¢‰ü(?Õwr>'øıÑcI≈@”BLK 0                             JÁ6‰K˘øy“u.#H•                ”BLK 0                             ûù≥[cy¶Fˆ‡.ÒŸ¸˘3^—[ø˚◊Œ™˘Ù¶øq\‰öƒ™ΩøŒÂöKº øÉaCá ïø‰‹Î.˚À?¶ 9˝≈Q?ujôy‚∞†ø∞. A‘ø˙⁄oÅÆÂ√?9êöÕ|•Ÿ?        ∂‡{*ú¥?◊„(&Î?œ=(C˚=@ôÎ•Ü˜@                $ÄL©≈?p$`áj@ÀæƒScT@                        ~◊Ÿøå–?K≤5´Õ±‘?                                √¸Y)˝?                                        ”BLK 0                             „´I€·9ó/\8†1Ó1‹r©˙‹Æ•O?yı6∞¢?"öo‚ÅÍ≠?‡ÊOØhÙ?D0J∞+ìÿøvMÍ“‡øVŸΩiFÔ?é1´]”îëø¿æPä÷¢?°ÆÂ£W.Áø2´wë«Êø        ®&’®˘≥ø¡¥‹ÀÎøB∂XØ∏V¿6iπÎ+
+¿                +»tŸ±ƒø?≤a ¿O/y~”¿                        Î…c+ÂP…øJ=JE…X‘ø                                $=Vd1˙ø                                        ”BLK 0                             UÆ#/‹ÂXä”è–CD_ÑêÁQ+>ø•jw∫ÈjÈ?¥_˜ÆfÂ˝ø1¿Ïµ¿dT?<r∏#¿Ü∂⁄ﬁZ¿Hé¶â¢?Ñ»∏`«»?B∑Ò#$?|3’∞@WΩY≤' @        ˜é´√Éoµø∫5⁄;PÔø‚;Ò%-m˛ø]Ë9%˜æ¯ø                ﬁ`T∏a…ø•t
+fs‘ıøõ5µg∂¿                        åÇ Gòˇ?+'¿Qq™@                                pSÑg2˜?                                        ”BLK 0                             bÃ2ëìO*9
+Myøè¯gX2Œ4Rø≤gK£Ú?UfÏÌ,¿¯?z9òï/@…Îœ.˝ @Ã82Å=@~Éëp)§ø=¢T(V¬–ø@<ÕÉ´ıøãmë}7Ü¿˝|•à;⁄¿        µ_51x±?Óîì€0Í?†©Ö¸é¯?∏|ŒR±˚¯?                Îg`º«?Ø<∆∞(Û?gjAñ∞!ˇ?                        ºÅc•e∫ˇøCœ–æ˙¿                                ÙÇÙø                                        ”BLK 0                                 Wt$h"çK¨àî
+¯öÉ95<U‰?ãA°‹p!?^jwËıB"ø∞+˘"Nk„?”BLK 0                             JÁ6‰K˘øy“u.#H•                ”BLK 0                                im≠ÀπÑªÙöÈØ<öÛa≥— I.˘?!äßîù6ø8HQÙÆ7?ü!2ü]˙?”BLK 0                             [Ò‡ëÏ7ÈC•~¥;≈-       Ä       Ä”BLK 0                             è}¥¶;˚ÒE;ä(!Ót;Áú-Œäæ~Ê1ï–0?K†§?=µ#$≥‚≤?ù00_T·ø≠+2*é<¿≈ ¨‘eˇÔ?{M>†Õ‚¿ø’H*îá‚?€Ωt¶´k@o2óÿQ@¿        ˛ÁâvjïMøñCxu≠Ä?é"√¿#˜‘ø@πr£ 5¿                Ô‡+ç≥LÊ?<‘	$'<ˇ? ¨#ö‘4¿                        aÈo® Ê—?-≈√…µ#@                                5	\BMN@@                                        ”BLK 0                             EV]‰w À‰U•v}@                                                                                                                                                                                                                                                                                                ”BLK 0                             §Z∫(z8Ö€|$óY85)ƒyé>Wü™◊≈Ã0øÿ§Z_ﬁ[5øõˇ"o≠Ë≤ø´í=˘„?xø`Cπ=@öË ÑM ?@ΩcÇﬁ¿?≈‹–≠8·ø“g5hü¿¢}◊»?@        YüùK?r.>÷3ì{ø®˜4w_◊?À"yéÉ55@                .«Á¿ ÊøQµ!i4P¿Ì≤âÔ4@                        Åk7~ˆ
+“øq@è"¥Ü¿                                ©ŒU¨≤ú>¿                                        ”BLK 0                             EV]‰w À‰U•v}@                                                                                                                                                                                                                                                                                                ”BLK 0                             ≈•≠Í⁄cÄ˜`ƒ)W¥≤•î~Ωı/É>⁄kÙ˛Ô?Áyﬁ°ﬁ«ø}´º«?üFyNılÎ?]tÕX®0@óV≠Ü…/?ÿ`î¿
+C^øP˛àdZ?î}Ø>Í‡?∞i˝èw<¿        öß¬
+r¥ø.™'¥Ø‚?≈eæ,@ˆY≠Ec3@                m?–u€ö©øoK¬>h”?'PÜò;@                        R—íˆ∆·?Lõ“
+UnP¿                                ± 'Æßÿ(@                                        ”BLK 0                             EV]‰w À‰U•v}@                                                                                                                                                                                                                                                                                                ”BLK 0                             F◊∫·Éπ6ÈOî]XB|©ˇ¡€~æáwæŸÖ ?Í "(á«?«b@a§Àæø!†‡ã|PÒø_1”;˛ã1¿eF‡¶≠/øbi¬}ﬂ[?€ŒÁÓŒGøﬂÅQiJ=›øäUL‡¯ü;@        ·ßn•h¥?]·àâcw‡ø4‡/Ç≥l¿ò[úπ~p6¿                tK@~ßP©?ÆüÒø≈<÷ø`8S®F;¿                        e{¨â„øÚîπ◊"P@                                l[‹ßá(¿                                        ”BLK 0                             EV]‰w À‰U•v}@                                                                                                                                                                                                                                                                                                ”BLK 0                                ◊Î™£âÛYRú[+»aGu˛hSH¬îÛ?ÆıI[sÒ?H£ıQ&ÒøØµxmÏÛ?”BLK 0                             JÁ6‰K˘øy“u.#H•                ”BLK 0                                2˙æ ¸=›zÁUÍè"Y7À{"ò›?æ'E7fÎŸøÆ°Ï¬XyŸ?òêtçÈ›?”BLK 0                             [Ò‡ëÏ7ÈC•~¥;≈-       Ä       Ä”BLK 0                             `Õ±˛S≤AÊ™ö\]Itá $>Âô=«NÅ1"]S?Ò^8ÍÒq?˛3p∆˘øÓ˛#§?%ø Ç`F¯Wb?ß˙äà
+ ?}Ê{O_îø¥Á˛_íøÏ≤XÓ˘<I? T5∆∂√v?        ˜©7ß?•äø‡ﬁŸ*ÓÃG?}ƒês2? ◊Jf¬íø                Òs£WŸ~íøÿäl≤5£G?˛◊/Œàø                        ∫™.Dm/;? ÑA¸¶îÉø                                 `R}B?                                        ”BLK 0                             g√∆√z‰ÕPt¶~t%«e–≤•^¿ùΩÈêÕ‡]Sø◊Œ|ærø+Î[*±$øî.≠m∏<øˇE<˛ºObø-ùå€ÌˇÔ?Åc}ÁfTî?∏ª⁄^tŒí?H⁄ñ•∆K? K∆rø        ˇÓù·õä?øäÕãc4? ‘â$BE? §Sk8¿í?                ˛£ÿ/Ωí?ôÿ7æ˜:M?ˇe$°∑å?                        VÉ¨’~"I? lÖœëÉ?                                êÜ£*<?                                        ”BLK 0                             ≈•€+xÚ‚#üZÜŒÔÑáòu÷
+>˛≈ı" ?ÊÔda∫_éøß€$ãõkíøÉ*µ´∂g;?  ≤	ßG?ó,≤ﬂéTS?ù.Ω˙%Âëø ¡i§F?(Ænµ§YC?¯ÕØ÷X?        ,ï`%∆Ét?{ zü∑âíø`˛<#?ˇÁvØjAá?                 ∂a¡Bø^Üúdî‡C?ˇ6\hø                        ~Ü-vπ&,ø Ï© •¯Å?                                ÄÆ‰Ë?                                        ”BLK 0                             &Te*¢˝3á¯‚Ñ˜Û˙Z¬ïÇ’æø∞≈¶‰ˇÔ??*!QWé?6y%$v í?V∑f_jN?ˇÌ˘Vd3?ØqTSøeO†—«ÿë?ÅƒCÊ√Â7?∞ˆﬂ÷J?pè"≠MXø        Y;‡&G©tø°M´=ïπí?∑⁄Y‹M? 8ı‚Ë,Éø                B ≤w[ü%ø≈9 û«¢J? çØõéh?                        *vƒH2ø 8!Óø                                  ˚â.˛¸æ                                        ”BLK 0                                d£J?F[W˝ì]ÛŒ0ÛÜlz◊ﬂ€ø˚N;¸—ŸYølÙxÕ◊Yøíıó‚€?”BLK 0                             JÁ6‰K˘øy“u.#H•                #ASDF BLOCK INDEX
+%YAML 1.1
+---
+- 94769
+- 94855
+- 94925
+- 95011
+- 95081
+- 95423
+- 95765
+- 96107
+- 96449
+- 96535
+- 96605
+- 96947
+- 97289
+- 97631
+- 97973
+- 98059
+- 98129
+- 98215
+- 98285
+- 98627
+- 98969
+- 99311
+- 99653
+- 99995
+- 100337
+- 100679
+- 101021
+- 101107
+- 101177
+- 101263
+- 101333
+- 101675
+- 102017
+- 102359
+- 102701
+- 102787
+...
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       

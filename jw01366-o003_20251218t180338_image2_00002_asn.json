@@ -1,0 +1,24 @@
+{
+    "asn_type": "image2",
+    "asn_rule": "candidate_Asn_Lv2ImageNonScience",
+    "version_id": "20251218t180338",
+    "code_version": "1.20.2",
+    "degraded_status": "No known degraded exposures in association.",
+    "program": "01366",
+    "constraints": "DMSAttrConstraint({'name': 'program', 'sources': ['program'], 'value': '1366'})\nDMSAttrConstraint({'name': 'is_tso', 'sources': ['tsovisit'], 'value': 't'})\nConstraint_TargetAcq({'name': 'target_acq', 'value': np.str_('target_acquisition')})\nDMSAttrConstraint({'name': 'non_science', 'sources': ['exp_type'], 'value': 'mir_coroncal|nis_focus|nrc_focus|nrs_focus|nrs_image|mir_tacq|mir_taconfirm|nis_taconfirm|nis_tacq|nrc_taconfirm|nrc_tacq|nrs_confirm|nrs_msata|nrs_taconfirm|nrs_tacq|nrs_taslit|nrs_verify|nrs_wata'})\nDMSAttrConstraint({'name': 'exp_type', 'sources': ['exp_type'], 'value': 'nrs_msaspec'})\nDMSAttrConstraint({'name': 'asn_candidate', 'sources': ['asn_candidate'], 'value': \"\\\\('o003',\\\\ 'observation'\\\\)\"})",
+    "asn_id": "o003",
+    "asn_pool": "jw01366_20251218t180338_pool.csv",
+    "target": "1",
+    "products": [
+        {
+            "name": "jw01366003001_02101_00001-seg001_nrs1",
+            "members": [
+                {
+                    "expname": "jw01366003001_02101_00001-seg001_nrs1_rate.fits",
+                    "exptype": "science",
+                    "exposerr": "null"
+                }
+            ]
+        }
+    ]
+}

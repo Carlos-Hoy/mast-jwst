@@ -1,0 +1,18 @@
+header = {
+    'derived_from' : 'jwst_1463.pmap',
+    'description' : 'Hand-edit to define all step parameter reftypes for all instruments',
+    'mapping' : 'PIPELINE',
+    'name' : 'jwst_1464.pmap',
+    'observatory' : 'JWST',
+    'parkey' : ('META.INSTRUMENT.NAME',),
+    'sha1sum' : 'c0e13569bf31684ea3842719cb2127120edf30c5',
+}
+
+selector = {
+    'FGS' : 'jwst_fgs_0124.imap',
+    'MIRI' : 'jwst_miri_0468.imap',
+    'NIRCAM' : 'jwst_nircam_0333.imap',
+    'NIRISS' : 'jwst_niriss_0292.imap',
+    'NIRSPEC' : 'jwst_nirspec_0420.imap',
+    'SYSTEM' : 'jwst_system_0058.imap',
+}
